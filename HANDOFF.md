@@ -1,29 +1,19 @@
 # Production publication controller
 
-## 2026-11-30 — Exact-activation recovery controller
+## Current operating status — 2026-11-30
 
-Working branch: `fix/reconciler-explicit-dispatch-20261130`, PR #78, starting
-head `6ade4d3ebfb815ba494c0e6e5746aba9a39168b8`. This default-branch controller
-dispatches the existing application publisher on `feature/unified-review-grid-lab`.
-This branch has no `lab/` app; a Vercel preview reporting a missing `lab` root is
-not an application build result. Do not change the Vercel project root for it.
+- Controller code is active on `main` at `b7a22216bc9f692e415cb2f48e976a115de0f8b9` through [PR #78](https://github.com/Garrincha077/StockScout-Trend-Birth/pull/78). Its exact reviewed head was `458f11ac79de513a4842a804ab871f2534b7f2e5`; main [CI 46393331144](https://github.com/Garrincha077/StockScout-Trend-Birth/actions/runs/46393331144) passed.
+- Application recovery [PR #79](https://github.com/Garrincha077/StockScout-Trend-Birth/pull/79) is merged on `feature/unified-review-grid-lab` at `e883bdc638cabd0bc48ce9100acb195fb79615ee`, verified at 11:32 Europe/Zagreb. It automatically started production [run 46400929163](https://github.com/Garrincha077/StockScout-Trend-Birth/actions/runs/46400929163).
+- Production [run 46400929163](https://github.com/Garrincha077/StockScout-Trend-Birth/actions/runs/46400929163) completed successfully at 11:56:41 Europe/Zagreb, including final post-fetch publication validation and the separate historical-calibration job. It synchronized 16 owner-watchlist names and published commit `cec77bfc627ad3039ade32607904cabd8d39cdeb` (parent `e883bdc`). Current coverage is 2,620/2,620 evaluated prices and 79/79 Review charts; Kell is explicitly partial at 2,082/2,083 charts, with LW missing.
+- Verified the [public application](https://stockscout-trend-birth-review-lab.vercel.app/) at 11:59:28 Europe/Zagreb: EOD `2026-11-27`, Unified run `2026-11-27-eod-46102672662-1`, manifest SHA-256 `560f9a06cd6743276ea9fd4b9d77833f6de81a4218a01b968c623b78980f6f46`, snapshot SHA-256 `199a996ccdba14d57be83daae0b26dcc7c796af9b0d2e73a306cf633c85b33b3`. Vercel production deployment `dpl_C6Uovmcn527ZzWaRjvMCviWwZ9VX` is READY on the published commit and owns the public alias. Both bootstrap versions, research and individual-case assets passed HTTP/identity/hash verification; Daily Review and Statistics displayed the current date in the browser.
+- Statistics correctly retain 41/46 observed sessions, missing October 15/19 and November 23/24/25. Passing the calibration job does not make the historical sample eligible: its 5D coverage is 83.15% and `eligible5D=false`. Production excludes four source names with `no_session_bar` and two tracked-only names with `bar_session_mismatch`; the application log lists the exact names and dates. Do not treat the evaluated-price denominator as coverage of every raw source or owner name.
+- The [application handoff](https://github.com/Garrincha077/StockScout-Trend-Birth/blob/feature/unified-review-grid-lab/HANDOFF.md), its `docs/PROJECT_LOG.md` and `docs/NOVEMBER_EOD_RECOVERY.md` hold the full recovery provenance and activation evidence. This controller branch has no `lab/` application. A Vercel preview failing with `NOW_SANDBOX_WORKER_ROOTDIR_NOT_EXIST` is not an application build result; do not change the project root for it.
 
-The controller verifies the completed NYSE session, all three mode identities
-and hashes, the exact successful upstream run attempt and its required jobs.
-It compares the full session/run/manifest identity, prevents rollback, and
-reserves one `dispatch=pending` marker before POST. Failed or ambiguous POSTs
-and unresolved old markers block automatic replay; investigate actual runs
-before taking a recovery action. No post-dispatch branch write can race the
-publisher. Only the `main` production reconcile job has write permissions.
+## Controller guarantees and remaining limits
 
-Local verification: 21 reconciliation regressions and 13 shared refresh
-controller regressions pass. Exact remote CI and activation remain to verify.
-See `docs/PROJECT_LOG.md` for the reviewed heads, boundaries and tests.
+The controller verifies the latest completed NYSE session, all three Unified mode identities and hashes, the exact successful upstream run attempt and its required jobs. It compares the full session/run/manifest identity, prevents rollback, and reserves one `dispatch=pending` marker before explicit workflow dispatch. Failed or ambiguous dispatches and unresolved legacy markers block automatic replay. Investigate actual runs before taking a recovery action. No post-dispatch branch write can race the publisher. Within the reconciliation workflow, only the `main` production reconcile job has write permissions.
 
-At investigation the public application remained at 2026-11-20. Missing
-November 23/24/25/27 source artifacts are separately preserved. Their exact
-Unified quotes can be recovered, but historical owner membership and observed
-Trend Birth phases must not be invented. Recovery work is isolated on an
-application topic branch and must retain current EOD freshness, content hashes,
-stage/quote parity, coverage and research checks. This controller change alone
-does not restore the data. No manual Telegram delivery is part of the repair.
+The controller passed 21 reconciliation and 13 shared refresher regressions. Exact-head [CI 46392536847](https://github.com/Garrincha077/StockScout-Trend-Birth/actions/runs/46392536847) and the merged-main CI passed; these branch push checks did not perform a production reconciliation. The next scheduled controller execution after recovery has not yet been observed. Verify its actual run and resulting publication before claiming future scheduled delivery is proven.
+
+The application repair uses exact, independently verified original Unified quotes for November 23/24/25 only to satisfy past operational continuity. The current EOD must pass the ordinary owner-watchlist sync, freshness, content hashes, stage/close parity, coverage and research checks. It does not recreate historical owner membership, observed Trend Birth phases or missing statistical outcomes. Ranking and scoring are unchanged. No manual Telegram delivery is part of this repair; independent scheduled senders retain their existing guards.
+
