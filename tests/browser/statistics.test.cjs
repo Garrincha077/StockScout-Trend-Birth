@@ -6,6 +6,7 @@ const {createHash}=require('node:crypto');
 const {readFile}=require('node:fs/promises');
 const {resolve,sep,extname}=require('node:path');
 const {chromium}=require('playwright');
+const {weeklyCaseDates}=require('../fixtures/weekly-case-dates.cjs');
 
 const root=resolve(__dirname,'../../lab');
 let server,browser,base;
@@ -114,6 +115,8 @@ test('Weekly Base outcomes expose measured pairs, missing prices and pending hor
   const publication=JSON.parse(await readFile(resolve(root,'data/publication.json'),'utf8'));
   const source={runId:publication.runId,sessionDate:publication.sessionDate,unifiedManifestSha256:publication.unifiedManifestSha256};
   const snapshotId=publication.snapshotId;
+  const calendar=JSON.parse(await readFile(resolve(root,'data/exchange-sessions-v1.json'),'utf8'));
+  const caseDates=weeklyCaseDates(calendar,source.sessionDate);
   forward.source=source;
   const observed=(close,ret)=>({status:'measured',entryClose:100,exitClose:close,returnPct:ret,reasons:[]});
   const waiting={status:'pending',entryClose:100,exitClose:null,returnPct:null,reasons:[]};
@@ -123,10 +126,10 @@ test('Weekly Base outcomes expose measured pairs, missing prices and pending hor
   const late=Object.fromEntries(['5','20','63','126'].map(key=>[key,{signal:{...waiting,entryClose:null},control:null}]));
   const casesSchema='weekly-base-cases-v1';
   const cases=JSON.stringify({schemaVersion:casesSchema,source,asOf:source.sessionDate,reviewSnapshotId:snapshotId,caseCount:3,
-    days:[{signalDate:'2026-11-05',entryDate:'2026-11-06',exitDates:{5:'2026-11-13',20:'2026-12-07',63:null,126:null},
+    days:[{...caseDates.matured,
       cases:[{ticker:'AAA',stage:'3',controlTicker:'PEER',matchStatus:'paired',outcomes:allLong({signal:observed(105,5),control:observed(98,-2)})},
         {ticker:'BBB',stage:'3',controlTicker:'ALT',matchStatus:'paired',outcomes:allLong({signal:missing,control:observed(98,-2)})}]},
-    {signalDate:source.sessionDate,entryDate:'2026-11-18',exitDates:{5:'2026-11-25',20:'2026-12-17',63:null,126:null},
+    {...caseDates.pending,
       cases:[{ticker:'LATE',stage:'4',controlTicker:null,matchStatus:'missing_features',outcomes:late}]}]});
   const caseSha=createHash('sha256').update(cases).digest('hex');
   const casePath='data/research-runs/'+snapshotId+'--weekly-cases--'+caseSha+'.json';
@@ -163,14 +166,14 @@ test('Weekly Base outcomes expose measured pairs, missing prices and pending hor
   await page.locator('#siWeeklyCasesRetry').click();
   await page.locator('#siWeeklyCasesContent').waitFor();
   assert.equal(caseRequests,2);
-  assert.equal(await page.locator('#siWeeklyCaseDate').inputValue(),'2026-11-05');
+  assert.equal(await page.locator('#siWeeklyCaseDate').inputValue(),caseDates.matured.signalDate);
   assert.match(await page.locator('#siWeeklyCaseCounts').innerText(),/Izmjereno 1 od 2.*razlika za ovaj datum \+7 p. b./);
   assert.match(await page.locator('#siWeeklyCaseList').innerText(),/Kontrola · PEER/);
   assert.match(await page.locator('#siWeeklyCaseList').innerText(),/Nedostaje zatvaranje dionice na izlazu/);
   await page.selectOption('#siWeeklyCaseDate',source.sessionDate);
-  assert.match(await page.locator('#siWeeklyCaseWindow').innerText(),/planirani izlaz 2026-11-25/);
+  assert.match(await page.locator('#siWeeklyCaseWindow').innerText(),new RegExp('planirani izlaz '+caseDates.pending.exitDates['5']));
   assert.match(await page.locator('#siWeeklyCaseList').innerText(),/LATE.*Na čekanju/s);
-  await page.selectOption('#siWeeklyCaseDate','2026-11-05');
+  await page.selectOption('#siWeeklyCaseDate',caseDates.matured.signalDate);
   await page.selectOption('#siWeeklyBaseGroup','4');
   assert.equal(await page.locator('#siWeeklyCaseDate').inputValue(),source.sessionDate);
   assert.equal(await page.locator('#siWeeklyBaseSummary').isVisible(),false);
