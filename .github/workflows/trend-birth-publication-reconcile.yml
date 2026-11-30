@@ -1,6 +1,11 @@
 name: Trend Birth Production Publication Reconciler
 
 on:
+  pull_request:
+    paths:
+      - "scripts/reconcile_trend_birth_publication.py"
+      - "tests/test_reconcile_dispatch.py"
+      - ".github/workflows/trend-birth-publication-reconcile.yml"
   push:
     branches: [main]
     paths:
