@@ -11,6 +11,7 @@ from pathlib import Path
 from archive_trend_birth_closes import extract, load_prices
 from publish_review_research import validate_research
 from publish_review_snapshot import validate_revision, validate_shortlists
+from recovered_eod_quotes import DEFAULT_PIN_PATH, load_verified_recovered_quotes
 from trend_birth_intelligence import all_points, load_months, point_from_snapshot
 from validate_unified_review_bundle import identity
 
@@ -66,10 +67,20 @@ def validate(directory, calendar, now, previous=None, require_research=False):
     expected_quotes = point["expectedEvaluated"]
     if not expected_quotes or point["priceCount"] / expected_quotes < 0.99:
         raise ValueError("Current evaluated-ticker price coverage below 99%")
+    # This separate evidence may establish an original Unified quote session.
+    # It never enters observed stage/close archives or the outcome statistics,
+    # and cannot replace any of the current-session checks above.
+    recovered = load_verified_recovered_quotes(
+        directory / "recovered-eod-quotes", DEFAULT_PIN_PATH,
+        calendar=calendar, as_of=day,
+    )
+    used_recovery = []
     if previous:
         prior = previous["sessionDate"]
         validate_revision(previous, day, run)
-        gaps = [session for session in closes if prior < session <= day and session not in quotes]
+        missing = [session for session in closes if prior < session <= day and session not in quotes]
+        used_recovery = [session for session in missing if session < day and session in recovered]
+        gaps = [session for session in missing if session not in used_recovery]
         if gaps:
             raise ValueError("New EOD session gap: " + ", ".join(gaps))
     internals = read(directory / "trend-birth-market-internals.json")
@@ -89,6 +100,9 @@ def validate(directory, calendar, now, previous=None, require_research=False):
     return {"status": "ok", "sessionDate": day, "runId": run,
             "expectedSessionDate": expected, "priceCount": point["priceCount"],
             "expectedEvaluated": expected_quotes, "minimumPriceCoveragePct": 99,
+            "recoveredQuoteSessions": used_recovery,
+            "recoveredQuoteScope": "unified-as-published",
+            "historicalStageGapsUnchanged": True,
             "checkedAt": now.isoformat()}
 
 

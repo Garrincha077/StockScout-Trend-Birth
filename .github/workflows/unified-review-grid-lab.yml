@@ -10,6 +10,7 @@ on:
       - "feature/persistent-watchlist"
       - "feature/unified-watchlist-integration"
       - "feature/kell-trend-birth-radar"
+      - "feature/verified-eod-recovery-20261130"
     paths:
       - "lab/**"
       - "scripts/**"
@@ -127,6 +128,11 @@ jobs:
       - name: Sync owner watchlist into Trend Birth tracked input
         if: github.event_name != 'pull_request' && github.ref == 'refs/heads/feature/unified-review-grid-lab'
         run: python scripts/sync_owner_watchlist.py --output lab/data/tracked-watchlist.json
+
+      - name: Preserve previous publication for validation
+        run: |
+          mkdir -p "$RUNNER_TEMP/trend-birth-validation"
+          git show "${GITHUB_SHA}:lab/data/publication.json" > "$RUNNER_TEMP/trend-birth-validation/previous-publication.json"
 
       - name: Build read-only snapshot from activated Unified public data
         run: python scripts/build_review_snapshot.py --output lab/data/latest.json
@@ -280,6 +286,12 @@ jobs:
             --output lab/data/kell-forward-validation.json
           python scripts/publish_review_research.py --directory lab/data
           rm -f -- lab/data/weekly-base-cases.json
+      - name: Validate complete EOD publication before publishing
+        run: |
+          python scripts/validate_eod_publication.py --require-research --previous-publication "$RUNNER_TEMP/trend-birth-validation/previous-publication.json"
+          python scripts/publish_watchlist_snapshot.py --validate --directory lab/data
+          python scripts/publish_review_changes.py --validate --directory lab/data
+          python scripts/publish_review_spy.py --validate --directory lab/data
       - name: Publish aligned Review + Kell data atomically
         if: github.event_name != 'pull_request' && (github.ref == 'refs/heads/feature/unified-review-grid-lab' || github.ref == 'refs/heads/feature/kell-mcp-lab' || github.ref == 'refs/heads/fix/kell-review-date-alignment' || github.ref == 'refs/heads/feature/persistent-watchlist' || github.ref == 'refs/heads/feature/unified-watchlist-integration')
         run: |
@@ -550,3 +562,4 @@ jobs:
             lab/data/kell-gold-set-eval.json
             lab/data/kell-forward-validation.json
           retention-days: 30
+

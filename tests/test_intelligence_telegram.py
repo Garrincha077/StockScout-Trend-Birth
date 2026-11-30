@@ -1,3 +1,4 @@
+import copy
 import importlib.util
 from pathlib import Path
 import unittest
@@ -73,6 +74,40 @@ class IntelligenceTelegramTests(unittest.TestCase):
         prior = {"kellCandidates": [{"ticker": "AAA", "trendBirth": {"available": True, "stage": 3}}]}
         with self.assertRaisesRegex(ValueError, "not aligned"):
             alerts.build_alerts(current, prior, "https://example.org/", intelligence=self.payload())
+
+    def test_gapped_eod_digest_labels_stored_observations_without_changing_counts(self):
+        intelligence = self.payload()
+        intelligence["source"].update(
+            sessionDate="2026-11-27", previousSessionDate="2026-11-20", runId="nov27",
+        )
+        intelligence["stability"] = {
+            "quality": {"atLeast3": 2, "latestDropouts": 1,
+                "retention": {"kept": 5, "eligible": 7, "percent": 71.4}},
+            "four": {"atLeast3": 1, "latestDropouts": 1,
+                "retention": {"kept": 4, "eligible": 5, "percent": 80.0}},
+        }
+        current = {
+            "source": {"sessionDate": "2026-11-27", "runId": "nov27"},
+            "trendBirthRadar": {"schemaVersion": "trend-birth-radar-v1",
+                "stageCounts": intelligence["counts"], "evaluatedCount": 5,
+                "unavailableCount": 0},
+            "kellCandidates": [{"ticker": "AAA", "trendBirth": {"stage": 4}}],
+        }
+        prior = {"source": {"sessionDate": "2026-11-20"},
+                 "kellCandidates": [{"ticker": "AAA", "trendBirth": {"stage": 3}}]}
+        before = copy.deepcopy((current, prior, intelligence))
+
+        result = alerts.build_alerts(current, prior, "https://example.org/", intelligence=intelligence)
+
+        self.assertEqual((result["triggerCount"], result["readyCount"], result["invalidatedCount"]), (1, 0, 0))
+        self.assertEqual([item["kind"] for item in result["messages"]], ["intelligence-eod"])
+        body = result["messages"][0]["text"]
+        self.assertIn("Usporedba spremljenih EOD očitanja: 2026-11-20 → 2026-11-27", body)
+        self.assertIn("≥3 spremljena EOD očitanja): 2", body)
+        self.assertIn("sljedećem spremljenom EOD očitanju: 3+/4 71.4%", body)
+        self.assertIn("ne potvrđuju stanje u neopaženim burzovnim sesijama", body)
+        self.assertNotIn("ostanak idući EOD", body)
+        self.assertEqual((current, prior, intelligence), before)
 
 
 if __name__ == "__main__":

@@ -47,6 +47,7 @@ class ReviewPublicationWorkflowTests(unittest.TestCase):
             write("lab/data/kell-chart-runs/.keep", {})
             (checkout / "scripts").mkdir()
             for name in ["trend_birth_quality_history.py", "validate_eod_publication.py",
+                         "recovered_eod_quotes.py",
                          "archive_trend_birth_closes.py", "trend_birth_intelligence.py",
                          "validate_unified_review_bundle.py",
                          "pack_review_storage.py", "review_archive_io.py", "market_sessions.py",

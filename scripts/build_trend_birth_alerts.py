@@ -275,7 +275,7 @@ def build_alerts(
             lines.append("Početno očitanje — povijesne promjene još nisu dostupne.")
         else:
             lines.extend([
-                f"Usporedba: {source.get('previousSessionDate')} → {source['sessionDate']}",
+                f"Usporedba spremljenih EOD očitanja: {source.get('previousSessionDate')} → {source['sessionDate']}",
                 f"Zajednički evaluirano: {intelligence['commonEvaluated']}",
                 f"Nova 4/4: {intelligence['newFour']} · Prelazak na 3/4: {intelligence['toReady']}",
                 f"Napredovalo: {intelligence['upgrades']} · Nazadovalo: {intelligence['downgrades']}",
@@ -285,17 +285,18 @@ def build_alerts(
             four = stability.get("four") or {}
             if quality and four:
                 lines.extend([
-                    f"Stabilni 3+/4 (≥3 EOD): {quality.get('atLeast3', '—')} · 4/4 (≥3 EOD): {four.get('atLeast3', '—')}",
+                    f"Stabilni 3+/4 (≥3 spremljena EOD očitanja): {quality.get('atLeast3', '—')} · 4/4 (≥3 spremljena očitanja): {four.get('atLeast3', '—')}",
                     f"Zadnji padovi: iz 3+/4 {quality.get('latestDropouts', '—')} · iz 4/4 {four.get('latestDropouts', '—')}",
                 ])
                 q_ret = quality.get("retention") or {}
                 f_ret = four.get("retention") or {}
                 if q_ret.get("percent") is not None and f_ret.get("percent") is not None:
                     lines.append(
-                        f"Povijesni ostanak idući EOD: 3+/4 {q_ret['percent']:.1f}% "
+                        f"Povijesni ostanak u sljedećem spremljenom EOD očitanju: 3+/4 {q_ret['percent']:.1f}% "
                         f"({q_ret['eligible']} usporedbi) · 4/4 {f_ret['percent']:.1f}% "
                         f"({f_ret['eligible']} usporedbi)"
                     )
+                lines.append("Usporedbe ne potvrđuju stanje u neopaženim burzovnim sesijama.")
 
             def group(label: str, tickers: list[str], max_names: int = 14) -> None:
                 unique = list(dict.fromkeys(tickers))
