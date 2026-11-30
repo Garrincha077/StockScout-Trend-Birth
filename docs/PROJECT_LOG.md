@@ -4,6 +4,17 @@ This file is the durable handoff for `Garrincha077/StockScout-Trend-Birth`.
 
 Update it after every meaningful code, workflow, data-contract, research-methodology or product-architecture change.
 
+## 2026-11-30 — Consolidate exact activation reconciliation
+
+- Branch: `fix/reconciler-explicit-dispatch-20261130`, PR #78; reviewed starting head `6ade4d3ebfb815ba494c0e6e5746aba9a39168b8`. Selectively incorporates the source-identity and workflow-boundary improvements proposed in PR #77 (`0acb8f2e39cc8f8ddab324ceeb49253dc8d5d575`), retaining current authenticated API reads and reservation-before-dispatch ordering.
+- Reuse the existing refresh controller's completed NYSE session and all-three-mode manifest hash/identity checks. Require the exact Unified run attempt and its successful Pages/notification jobs. Compare the source-manifest digest as well as session/run, reject same-session rollback to an older run or attempt, and recheck the verified activation before reserving work.
+- Write one durable `dispatch=pending` reservation before the publisher POST. A failed or ambiguous response remains explicitly blocked, with no automatic retry. The reservation is resolved by a matching publication; there is no second trigger-file commit after dispatch that could race the publisher's commit. Recognize both historical session-only marker forms and older activation markers without a digest; they require investigation before replay.
+- Pull-request fixture jobs have read-only permissions. Only the production reconcile job on `main` receives contents/actions write permissions. The workflow uses the existing pinned refresh dependency lock and runs both the reconciler and shared refresh controller suites.
+- Changed: `scripts/reconcile_trend_birth_publication.py`, `tests/test_reconcile_dispatch.py`, `.github/workflows/trend-birth-publication-reconcile.yml`, and this log. No scanner, ranking, scoring, watchlist selection, market-data schema, Telegram delivery code, or EOD publication validation gate changed.
+- Local verification: 21 reconciler contracts and 13 existing refresh controller contracts pass with `requirements-refresh.lock`; Python syntax and workflow YAML structure/permissions also pass. Fixtures cover mismatched attempts, changed source digests, same-session rollback, corrected activations, all known legacy markers, reservation ordering/write failure, ambiguous dispatch and blocked repeat invocation. Remote CI and release verification are separate steps.
+- Limits: pending or legacy requests fail closed until their actual publisher/publication state is reconciled. This change does not restore missing 2026-11-23/24/25/27 historical stage/close evidence. The controller branch has no `lab/` application directory, so its Vercel preview is not a production application build.
+- Next: verify the exact PR head in CI, complete the independently audited historical recovery, and verify Review/Kell publication and deployed identity through their existing gates. No live publisher dispatch or Telegram send was performed during local validation.
+
 
 ## 2026-10-22 — Single daily verified refresh and 21 October recovery
 
@@ -99,3 +110,4 @@ Update it after every meaningful code, workflow, data-contract, research-methodo
 - Unified PR #102 merged as `dd8454edd907c546c0d87cbcae2d32a7df42328c`; CI `36987955750` and coordinated no-send Morning Recovery `36988467203` passed. Its GridView verification run `36988482782` passed with reserve/send steps and stage-delivery job skipped.
 - Vercel confirms preview `dpl_Hc9JhEahtEXP4sTJmDVevMJBZQqE` failed only because this scheduler branch has no configured lab Root Directory (`NOW_SANDBOX_WORKER_ROOTDIR_NOT_EXIST`). Production app remains on the existing feature branch; the deployed pointer, immutable archive and charts were independently verified.
 - Deployment settings were not changed to make an infrastructure-only branch look like an app. The actual activation-monitor job is green on main. New-source dispatch/wait paths are covered by regressions; production exercised the already-aligned path.
+
