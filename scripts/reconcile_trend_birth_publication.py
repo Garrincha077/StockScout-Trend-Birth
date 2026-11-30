@@ -130,6 +130,15 @@ def reconcile() -> None:
             f"Unresolved Review for {run_id}: exact activation was already requested. "
             f"Investigate {recent.get('html_url') if recent else 'Review Lab runs'}; no blind redispatch."
         )
+    # Legacy controller wrote session-only markers. Their dispatch identity is
+    # unproven: never automatically replay an existing legacy request.
+    legacy = re.compile(r"^unified-recovery\s+\S+\s+session=" +
+                        re.escape(session) + r"\s+source-run=(?:\d+)(?:\s|$)", re.M)
+    if legacy.search(existing):
+        raise RuntimeError(
+            f"Unresolved legacy session-only trigger for {session}; "
+            "inspect previous Review Lab attempts before any new dispatch."
+        )
     if verify_unified()[:2] != (session, run_id):
         raise RuntimeError("Unified activation changed during reconciliation")
 
