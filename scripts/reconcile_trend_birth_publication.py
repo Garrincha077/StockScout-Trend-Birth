@@ -20,6 +20,7 @@ REPO = "Garrincha077/StockScout-Trend-Birth"
 BRANCH = "feature/unified-review-grid-lab"
 TRIGGER_PATH = "lab/refresh-trigger.txt"
 PUB_PATH = "lab/data/publication.json"
+PUBLISHER_WORKFLOW = "unified-review-grid-lab.yml"
 API = "https://api.github.com"
 PUBLIC = "https://garrincha077.github.io/StockScout-Unified/data/manifest.json"
 RUN_PATTERN = re.compile(r"^(\d{4}-\d{2}-\d{2})-eod-(\d+)-(\d+)$")
@@ -81,6 +82,23 @@ def verify_unified() -> tuple[str, str, int]:
     return str(session), str(run_id), run_number
 
 
+def dispatch_publisher() -> None:
+    """Dispatch the existing publisher; a GITHUB_TOKEN push cannot trigger it."""
+    if not TOKEN:
+        raise RuntimeError("GH_TOKEN required for Review Lab dispatch")
+    endpoint = f"{API}/repos/{REPO}/actions/workflows/{PUBLISHER_WORKFLOW}/dispatches"
+    payload = json.dumps({"ref": BRANCH}).encode("utf-8")
+    request = urllib.request.Request(
+        endpoint, data=payload, method="POST",
+        headers={"Accept": "application/vnd.github+json",
+                 "Authorization": "Bearer " + TOKEN,
+                 "Content-Type": "application/json",
+                 "User-Agent": "TrendBirth-Daily-Reconciler"})
+    with urllib.request.urlopen(request, timeout=35) as response:
+        if response.status != 204:
+            raise RuntimeError(f"Review Lab dispatch returned HTTP {response.status}")
+
+
 def reconcile() -> None:
     session, run_id, upstream_id = verify_unified()
     pub_text, _ = contents(PUB_PATH)
@@ -92,35 +110,41 @@ def reconcile() -> None:
         raise RuntimeError("Refusing to roll back a newer Trend Birth publication")
 
     runs = github(
-        f"/repos/{REPO}/actions/runs"
-        f"?branch={urllib.parse.quote(BRANCH, safe='')}&per_page=50"
+        f"/repos/{REPO}/actions/workflows/{PUBLISHER_WORKFLOW}/runs"
+        f"?branch={urllib.parse.quote(BRANCH, safe='')}&per_page=100"
     ).get("workflow_runs", [])
     active_runs = [r for r in runs if r.get("status") != "completed"
                    and r.get("head_branch") == BRANCH]
     if active_runs:
-        print("IN_PROGRESS: existing Review build; no duplicate trigger: " +
+        print("IN_PROGRESS: existing Review Lab; no duplicate dispatch: " +
               ", ".join(str(r.get("html_url")) for r in active_runs))
         return
 
     existing, sha = contents(TRIGGER_PATH)
-    marker = re.compile(r"^unified-recovery\s+\S+\s+session=" + re.escape(session) + r"(?:\s|$)", re.M)
+    marker = re.compile(r"^unified-recovery\s+\S+\s+session=" +
+                        re.escape(session) + r"\s+activation=" + re.escape(run_id) +
+                        r"(?:\s|$)", re.M)
     if marker.search(existing):
         recent = next((r for r in runs if r.get("name") == "Unified Review Grid Lab"), None)
         raise RuntimeError(
-            f"Unresolved Review for {session}: previous trigger exists but publication still differs. "
-            f"Investigate {recent.get('html_url') if recent else 'Review Lab runs'}; will not blindly replay."
+            f"Unresolved Review for {run_id}: exact activation was already requested. "
+            f"Investigate {recent.get('html_url') if recent else 'Review Lab runs'}; no blind redispatch."
         )
+    if verify_unified()[:2] != (session, run_id):
+        raise RuntimeError("Unified activation changed during reconciliation")
+
     now = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z")
-    new_line = f"unified-recovery {now} session={session} source-run={upstream_id}"
+    new_line = f"unified-recovery {now} session={session} activation={run_id} source-run={upstream_id}"
     new_content = existing.rstrip("\n") + "\n" + new_line + "\n"
     result = github(f"/repos/{REPO}/contents/{TRIGGER_PATH}", method="PUT", data={
-        "message": f"ops: reconcile verified Unified session {session} into Trend Birth",
+        "message": f"ops: reconcile verified Unified activation {run_id} into Trend Birth",
         "content": base64.b64encode(new_content.encode("utf-8")).decode("ascii"),
         "sha": sha,
         "branch": BRANCH,
     })
-    print(f"TRIGGERED: {session} / {run_id}; commit {result['commit']['sha']}")
-    print("Follow the Unified Review Grid Lab workflow to terminal state. This check sends no alerts.")
+    dispatch_publisher()
+    print(f"DISPATCHED: {session} / {run_id}; trigger commit {result['commit']['sha']}")
+    print("Review Lab must finish successfully; reconciler sends no alerts.")
 
 
 if __name__ == "__main__":
