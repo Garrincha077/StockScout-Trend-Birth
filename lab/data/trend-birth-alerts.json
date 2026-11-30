@@ -1,15 +1,15 @@
 {
   "schemaVersion": "trend-birth-alerts-v1",
-  "sessionDate": "2026-11-20",
+  "sessionDate": "2026-11-27",
   "baselineOnly": false,
-  "readyCount": 14,
-  "triggerCount": 5,
-  "invalidatedCount": 3,
-  "dashboardUrl": "https://stockscout-trend-birth-review-lab.vercel.app/?snapshot=2026-11-20-eod-44857076021-1--4cf3191e0b73e50b5f9808fcbaccc1dea1fa270b4a08002ec9832c910793bc89",
+  "readyCount": 43,
+  "triggerCount": 154,
+  "invalidatedCount": 11,
+  "dashboardUrl": "https://stockscout-trend-birth-review-lab.vercel.app/?snapshot=2026-11-27-eod-46102672662-1--199a996ccdba14d57be83daae0b26dcc7c796af9b0d2e73a306cf633c85b33b3",
   "messages": [
     {
       "kind": "intelligence-eod",
-      "text": "📊 TREND BIRTH — JEDAN EOD SAŽETAK\nDatum: 2026-11-20\n📊 EOD setupi (Unified + watchlist)\n0/4: 1875 · 1/4: 422 · 2/4: 222 · 3/4: 42 · 4/4: 10\nAnalizirano 2571/2573; bez podataka 2\nUsporedba: 2026-11-19 → 2026-11-20\nZajednički evaluirano: 2554\nNova 4/4: 6 · Prelazak na 3/4: 15\nNapredovalo: 108 · Nazadovalo: 158\nStabilni 3+/4 (≥3 EOD): 20 · 4/4 (≥3 EOD): 2\nZadnji padovi: iz 3+/4 22 · iz 4/4 11\nPovijesni ostanak idući EOD: 3+/4 66.3% (6206 usporedbi) · 4/4 52.0% (3543 usporedbi)\nNova 4/4 · cijeli univerzum (6): SKWD, CTKB, KHC, UNFI, PAYO, YMM\nNovi 3/4 · cijeli univerzum (15): ECO, TECH, AOUT, HNI, LLYVA, SONO, SPNT, GFF, BLMN, CNNE (+5 ostalih)\nKell/tracked 4/4 (5): SKWD, UNFI, CTKB, PAYO, KHC\nKell/tracked 3/4 (14): ECO, AOUT, HNI, LLYVA, TECH, SPNT, SONO, GFF, BLMN, CNNE (+4 ostalih)\nKell/tracked invalidirani (3): KNTK, WTS, LOGI\nView dashboard: https://stockscout-trend-birth-review-lab.vercel.app/?snapshot=2026-11-20-eod-44857076021-1--4cf3191e0b73e50b5f9808fcbaccc1dea1fa270b4a08002ec9832c910793bc89"
+      "text": "📊 TREND BIRTH — JEDAN EOD SAŽETAK\nDatum: 2026-11-27\n📊 EOD setupi (Unified + watchlist)\n0/4: 2049 · 1/4: 279 · 2/4: 86 · 3/4: 51 · 4/4: 155\nAnalizirano 2620/2626; bez podataka 6\nUsporedba spremljenih EOD očitanja: 2026-11-20 → 2026-11-27\nZajednički evaluirano: 2544\nNova 4/4: 152 · Prelazak na 3/4: 42\nNapredovalo: 261 · Nazadovalo: 255\nStabilni 3+/4 (≥3 spremljena EOD očitanja): 19 · 4/4 (≥3 spremljena očitanja): 0\nZadnji padovi: iz 3+/4 18 · iz 4/4 8\nPovijesni ostanak u sljedećem spremljenom EOD očitanju: 3+/4 66.3% (6258 usporedbi) · 4/4 51.9% (3553 usporedbi)\nUsporedbe ne potvrđuju stanje u neopaženim burzovnim sesijama.\nNova 4/4 · cijeli univerzum (152): LNG, CNO, GRNT, ABT, SMG, VLY, TXRH, HCA, SSD, AXTA, UL, PROF, MO, CR (+138 ostalih)\nNovi 3/4 · cijeli univerzum (42): DUOL, WAY, MET, PAYC, MANU, NSC, HURN, WAB, CVLT, TRI (+32 ostalih)\nKell/tracked 4/4 (154): LNG, CNO, PROF, MO, SMG, SONO, ICLR, HCA, GRNT, UL, AXTA, GIC, RLGT, VLY (+140 ostalih)\nKell/tracked 3/4 (43): MET, PAYC, WAB, CVLT, BEN, AIN, BB, RS, HURN, TRI (+33 ostalih)\nKell/tracked invalidirani (11): CHKP, NTSK, TDC, KHC, HNI, BATRK, SAIL, RPD, RDWR, ALKS (+1 ostalih)\nView dashboard: https://stockscout-trend-birth-review-lab.vercel.app/?snapshot=2026-11-27-eod-46102672662-1--199a996ccdba14d57be83daae0b26dcc7c796af9b0d2e73a306cf633c85b33b3"
     }
   ],
   "v2": {
@@ -20,20 +20,20 @@
     "messages": [
       {
         "kind": "weekly",
-        "text": "🌱 WEEKLY BIRTH — early trend shortlist\n15 candidates\n\nTXNM · Trigger · 66W base · 1.16% MA · blue sky\nCB · Trigger · 54W base · 5.51% MA · blue sky\nFTS · Ready · 61W base · 1.84% MA · blue sky\nCPK · Ready · 85W base · 4.24% MA · blue sky\nMSCI · Ready · 68W base · 4.77% MA · blue sky\nUCB · Ready · 67W base · 5.16% MA · blue sky\nECL · Ready · 68W base · 5.58% MA · blue sky\nORLY · Compressed · 93W base · 0.83% MA · blue sky\nBANF · Compressed · 104W base · 1.9% MA · blue sky\nITW · Compressed · 104W base · 2.16% MA · blue sky\nHIG · Compressed · 74W base · 0.22% MA · blue sky\nORI · Compressed · 77W base · 0.97% MA · blue sky\nAIG · Compressed · 104W base · 3.07% MA · blue sky\nIDA · Compressed · 65W base · 0.67% MA · blue sky\nGATX · Compressed · 66W base · 0.8% MA · blue sky\n\nView dashboard: https://stockscout-trend-birth-review-lab.vercel.app/?snapshot=2026-11-20-eod-44857076021-1--4cf3191e0b73e50b5f9808fcbaccc1dea1fa270b4a08002ec9832c910793bc89"
+        "text": "🌱 WEEKLY BIRTH — early trend shortlist\n15 candidates\n\nTXNM · Trigger · 67W base · 1.32% MA · blue sky\nNATL · Trigger · 67W base · 3.66% MA · blue sky\nLLYVA · Trigger · 59W base · 3.67% MA · blue sky\nHIG · Ready · 75W base · 0.74% MA · blue sky\nAIG · Ready · 104W base · 3.6% MA · blue sky\nMGRC · Ready · 104W base · 3.72% MA · blue sky\nSWX · Ready · 64W base · 1.27% MA · blue sky\nFTS · Ready · 62W base · 2.17% MA · blue sky\nNWN · Ready · 62W base · 2.23% MA · blue sky\nCPK · Ready · 86W base · 4.6% MA · blue sky\nITT · Ready · 57W base · 2.58% MA · blue sky\nUCB · Ready · 68W base · 5.06% MA · blue sky\nCUBI · Ready · 68W base · 5.34% MA · blue sky\nARCC · Compressed · 103W base · 0.89% MA · blue sky\nOBDC · Compressed · 102W base · 1.04% MA · blue sky\n\nView dashboard: https://stockscout-trend-birth-review-lab.vercel.app/?snapshot=2026-11-27-eod-46102672662-1--199a996ccdba14d57be83daae0b26dcc7c796af9b0d2e73a306cf633c85b33b3"
       },
       {
         "kind": "kell-daily",
-        "text": "⚡ KELL DAILY — new or improved setups\n\nPSMT · base n break · readiness 93\nCALM · base n break · readiness 92\nHIG · wedge pop · readiness 91\nRCI · base n break · readiness 91\nPPC · wedge pop · readiness 90\n\nView dashboard: https://stockscout-trend-birth-review-lab.vercel.app/?snapshot=2026-11-20-eod-44857076021-1--4cf3191e0b73e50b5f9808fcbaccc1dea1fa270b4a08002ec9832c910793bc89"
+        "text": "⚡ KELL DAILY — new or improved setups\n\nKMPR · ema crossback · readiness 96\nDUOL · ema crossback · readiness 96\nKNX · ema crossback · readiness 96\nDRH · ema crossback · readiness 96\nHZN · ema crossback · readiness 96\n\nView dashboard: https://stockscout-trend-birth-review-lab.vercel.app/?snapshot=2026-11-27-eod-46102672662-1--199a996ccdba14d57be83daae0b26dcc7c796af9b0d2e73a306cf633c85b33b3"
       }
     ]
   },
-  "previousSessionDate": "2026-11-19",
-  "previousPath": "lab/data/kell-history/2026-11-19.json",
+  "previousSessionDate": "2026-11-20",
+  "previousPath": "lab/data/kell-history/2026-11-20.json",
   "source": {
-    "sessionDate": "2026-11-20",
-    "runId": "2026-11-20-eod-44857076021-1",
-    "unifiedManifestSha256": "7f4e4596b74ad3a77cb4b55f8ff099c1f722cf6e7be47431fbe715f0f62adf45"
+    "sessionDate": "2026-11-27",
+    "runId": "2026-11-27-eod-46102672662-1",
+    "unifiedManifestSha256": "560f9a06cd6743276ea9fd4b9d77833f6de81a4218a01b968c623b78980f6f46"
   },
-  "reviewSnapshotId": "2026-11-20-eod-44857076021-1--4cf3191e0b73e50b5f9808fcbaccc1dea1fa270b4a08002ec9832c910793bc89"
+  "reviewSnapshotId": "2026-11-27-eod-46102672662-1--199a996ccdba14d57be83daae0b26dcc7c796af9b0d2e73a306cf633c85b33b3"
 }
