@@ -11,6 +11,7 @@ on:
       - "feature/unified-watchlist-integration"
       - "feature/kell-trend-birth-radar"
       - "feature/verified-eod-recovery-20261130"
+      - "fix/verified-december-eod-trial"
     paths:
       - "lab/**"
       - "scripts/**"
