@@ -9,6 +9,7 @@ import json
 from pathlib import Path
 
 from archive_trend_birth_closes import extract, load_prices
+from december_gap_evidence import DATES as DECEMBER_DATES, verified_chart_gap_sessions
 from publish_review_research import validate_research
 from publish_review_snapshot import validate_revision, validate_shortlists
 from recovered_eod_quotes import DEFAULT_PIN_PATH, load_verified_recovered_quotes
@@ -35,6 +36,20 @@ def expected_session(calendar, now):
     if not due:
         raise ValueError("No completed expected EOD session")
     return due[-1]
+
+
+def verify_historical_continuity(closes, quotes, recovered, prior, day, calendar):
+    missing = [session for session in closes if prior < session <= day and session not in quotes]
+    originals = [session for session in missing if session < day and session in recovered]
+    gaps = [session for session in missing if session not in originals]
+    chart_evidence = []
+    if any(session < day and session in DECEMBER_DATES for session in gaps):
+        eligible = verified_chart_gap_sessions(calendar, day)
+        chart_evidence = [session for session in gaps if session < day and session in eligible]
+        gaps = [session for session in gaps if session not in chart_evidence]
+    if gaps:
+        raise ValueError("New EOD session gap: " + ", ".join(gaps))
+    return originals, chart_evidence
 
 
 def validate(directory, calendar, now, previous=None, require_research=False):
@@ -75,14 +90,13 @@ def validate(directory, calendar, now, previous=None, require_research=False):
         calendar=calendar, as_of=day,
     )
     used_recovery = []
+    used_chart_recovery = []
     if previous:
         prior = previous["sessionDate"]
         validate_revision(previous, day, run)
-        missing = [session for session in closes if prior < session <= day and session not in quotes]
-        used_recovery = [session for session in missing if session < day and session in recovered]
-        gaps = [session for session in missing if session not in used_recovery]
-        if gaps:
-            raise ValueError("New EOD session gap: " + ", ".join(gaps))
+        used_recovery, used_chart_recovery = verify_historical_continuity(
+            closes, quotes, recovered, prior, day, calendar,
+        )
     internals = read(directory / "trend-birth-market-internals.json")
     composite = read(directory / "trend-birth-composite-backtest.json")
     forward = read(directory / "trend-birth-stage-forward.json")
@@ -102,6 +116,8 @@ def validate(directory, calendar, now, previous=None, require_research=False):
             "expectedEvaluated": expected_quotes, "minimumPriceCoveragePct": 99,
             "recoveredQuoteSessions": used_recovery,
             "recoveredQuoteScope": "unified-as-published",
+            "laterChartEvidenceSessions": used_chart_recovery,
+            "laterChartEvidenceScope": "later-unified-chart-closes-not-original-session-output",
             "historicalStageGapsUnchanged": True,
             "checkedAt": now.isoformat()}
 
