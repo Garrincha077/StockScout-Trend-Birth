@@ -1,15 +1,15 @@
 {
   "schemaVersion": "trend-birth-alerts-v1",
-  "sessionDate": "2026-12-04",
+  "sessionDate": "2026-12-07",
   "baselineOnly": false,
-  "readyCount": 27,
-  "triggerCount": 111,
-  "invalidatedCount": 52,
-  "dashboardUrl": "https://stockscout-trend-birth-review-lab.vercel.app/?snapshot=2026-12-04-eod-47470569306-1--0d327566d83296b9016bce4ab30ee31909ad9d0e32e407766b6ce5ca05fd3b1b",
+  "readyCount": 19,
+  "triggerCount": 47,
+  "invalidatedCount": 8,
+  "dashboardUrl": "https://stockscout-trend-birth-review-lab.vercel.app/?snapshot=2026-12-07-eod-48009299527-1--b187cf5aa7180d0917660b0bdfe7d4a758d6b9d3b081796aa6a11a3a12d3a28f",
   "messages": [
     {
       "kind": "intelligence-eod",
-      "text": "📊 TREND BIRTH — JEDAN EOD SAŽETAK\nDatum: 2026-12-04\n📊 EOD setupi (Unified + watchlist)\n0/4: 1964 · 1/4: 328 · 2/4: 82 · 3/4: 55 · 4/4: 191\nAnalizirano 2620/2622; bez podataka 2\nUsporedba spremljenih EOD očitanja: 2026-12-01 → 2026-12-04\nZajednički evaluirano: 2585\nNova 4/4: 112 · Prelazak na 3/4: 26\nNapredovalo: 227 · Nazadovalo: 251\nStabilni 3+/4 (≥3 spremljena EOD očitanja): 101 · 4/4 (≥3 spremljena očitanja): 50\nZadnji padovi: iz 3+/4 110 · iz 4/4 78\nPovijesni ostanak u sljedećem spremljenom EOD očitanju: 3+/4 66.4% (6959 usporedbi) · 4/4 52.7% (4027 usporedbi)\nUsporedbe ne potvrđuju stanje u neopaženim burzovnim sesijama.\nNova 4/4 · cijeli univerzum (112): AYI, MTD, UTL, FMX, HNGE, AMC, RPM, PNW, COR, DORM, EXEL, VTR, SPNT, VTRS (+98 ostalih)\nNovi 3/4 · cijeli univerzum (26): APH, LECO, NSIT, EVI, MCO, NVS, HRB, MEDP, APPF, SGMT (+16 ostalih)\nKell/tracked 4/4 (111): HNGE, EXEL, FMX, MTD, AMC, VTRS, COR, AYI, SPNT, SGP, RPM, PNW, VTR, BTSG (+97 ostalih)\nKell/tracked 3/4 (27): NSIT, APH, EVI, MEDP, LECO, HRB, APPF, SGMT, MCO, NVS (+17 ostalih)\nKell/tracked invalidirani (52): S, BJRI, AVNT, PANL, RLGT, ZIM, AMGN, TRP, LMT, NXPI (+42 ostalih)\nView dashboard: https://stockscout-trend-birth-review-lab.vercel.app/?snapshot=2026-12-04-eod-47470569306-1--0d327566d83296b9016bce4ab30ee31909ad9d0e32e407766b6ce5ca05fd3b1b"
+      "text": "📊 TREND BIRTH — JEDAN EOD SAŽETAK\nDatum: 2026-12-07\n📊 EOD setupi (Unified + watchlist)\n0/4: 1880 · 1/4: 410 · 2/4: 102 · 3/4: 91 · 4/4: 125\nAnalizirano 2608/2610; bez podataka 2\nUsporedba spremljenih EOD očitanja: 2026-12-04 → 2026-12-07\nZajednički evaluirano: 2592\nNova 4/4: 47 · Prelazak na 3/4: 21\nNapredovalo: 168 · Nazadovalo: 181\nStabilni 3+/4 (≥3 spremljena EOD očitanja): 88 · 4/4 (≥3 spremljena očitanja): 24\nZadnji padovi: iz 3+/4 89 · iz 4/4 113\nPovijesni ostanak u sljedećem spremljenom EOD očitanju: 3+/4 66.3% (7202 usporedbi) · 4/4 52.1% (4218 usporedbi)\nUsporedbe ne potvrđuju stanje u neopaženim burzovnim sesijama.\nNova 4/4 · cijeli univerzum (47): INSW, FRO, ASC, MPLX, ECO, SLAB, NUE, DG, AMT, CERT, TTEK, TRMD, BEKE, CHA (+33 ostalih)\nNovi 3/4 · cijeli univerzum (21): LW, EPD, GFF, SHEL, PAYO, SLDE, LUV, TPG, RL, GM (+11 ostalih)\nKell/tracked 4/4 (47): FRO, INSW, ECO, PTGX, TRMD, ATI, CVLT, NUE, HAE, SLAB, OKE, ASC, DG, BJRI (+33 ostalih)\nKell/tracked 3/4 (19): LW, EPD, SLDE, LUV, TPG, RL, GFF, SHEL, PAYO, GM (+9 ostalih)\nKell/tracked invalidirani (8): DHT, MGNI, UL, RELY, RBRK, MRVI, HRB, APH\nView dashboard: https://stockscout-trend-birth-review-lab.vercel.app/?snapshot=2026-12-07-eod-48009299527-1--b187cf5aa7180d0917660b0bdfe7d4a758d6b9d3b081796aa6a11a3a12d3a28f"
     }
   ],
   "v2": {
@@ -19,21 +19,17 @@
     "kellDailyCount": 5,
     "messages": [
       {
-        "kind": "weekly",
-        "text": "🌱 WEEKLY BIRTH — early trend shortlist\n15 candidates\n\nTXNM · Trigger · 68W base · 1.52% MA · blue sky\nNATL · Trigger · 66W base · 4.29% MA · blue sky\nITW · Ready · 104W base · 3.21% MA · blue sky\nXEL · Ready · 86W base · 1.82% MA · blue sky\nTDY · Ready · 66W base · 0.77% MA · blue sky\nSWX · Ready · 65W base · 1.16% MA · blue sky\nAEE · Ready · 65W base · 2.04% MA · blue sky\nTRP · Ready · 56W base · 1.71% MA · blue sky\nNWN · Ready · 63W base · 2.67% MA · blue sky\nCPK · Ready · 87W base · 4.84% MA · blue sky\nNSC · Ready · 53W base · 2.98% MA · blue sky\nPKG · Ready · 68W base · 5.72% MA · blue sky\nARCC · Compressed · 104W base · 0.85% MA · blue sky\nTSLX · Compressed · 101W base · 1.26% MA · blue sky\nOBDC · Compressed · 100W base · 1.26% MA · blue sky\n\nView dashboard: https://stockscout-trend-birth-review-lab.vercel.app/?snapshot=2026-12-04-eod-47470569306-1--0d327566d83296b9016bce4ab30ee31909ad9d0e32e407766b6ce5ca05fd3b1b"
-      },
-      {
         "kind": "kell-daily",
-        "text": "⚡ KELL DAILY — new or improved setups\n\nTKR · ema crossback · readiness 96\nNGS · ema crossback · readiness 96\nAPH · ema crossback · readiness 96\nNMM · ema crossback · readiness 96\nAYI · ema crossback · readiness 96\n\nView dashboard: https://stockscout-trend-birth-review-lab.vercel.app/?snapshot=2026-12-04-eod-47470569306-1--0d327566d83296b9016bce4ab30ee31909ad9d0e32e407766b6ce5ca05fd3b1b"
+        "text": "⚡ KELL DAILY — new or improved setups\n\nCECO · ema crossback · readiness 96\nBIO · ema crossback · readiness 96\nATRO · ema crossback · readiness 96\nPFE · ema crossback · readiness 96\nTLN · ema crossback · readiness 96\n\nView dashboard: https://stockscout-trend-birth-review-lab.vercel.app/?snapshot=2026-12-07-eod-48009299527-1--b187cf5aa7180d0917660b0bdfe7d4a758d6b9d3b081796aa6a11a3a12d3a28f"
       }
     ]
   },
-  "previousSessionDate": "2026-12-01",
-  "previousPath": "lab/data/kell-history/2026-12-01.json",
+  "previousSessionDate": "2026-12-04",
+  "previousPath": "lab/data/kell-history/2026-12-04.json",
   "source": {
-    "sessionDate": "2026-12-04",
-    "runId": "2026-12-04-eod-47470569306-1",
-    "unifiedManifestSha256": "f4deac9c9220e39553d726241b18c6e09919cc2ec181ec46eecebea4379dbe3a"
+    "sessionDate": "2026-12-07",
+    "runId": "2026-12-07-eod-48009299527-1",
+    "unifiedManifestSha256": "619815a49bc01d432a8c90987f50e6b70a37c46d3aa08588c12c49080797b4f9"
   },
-  "reviewSnapshotId": "2026-12-04-eod-47470569306-1--0d327566d83296b9016bce4ab30ee31909ad9d0e32e407766b6ce5ca05fd3b1b"
+  "reviewSnapshotId": "2026-12-07-eod-48009299527-1--b187cf5aa7180d0917660b0bdfe7d4a758d6b9d3b081796aa6a11a3a12d3a28f"
 }

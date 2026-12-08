@@ -1,0 +1,197 @@
+{
+  "schemaVersion": "weekly-birth-shadow-audit-v1",
+  "sessionDate": "2026-12-07",
+  "runId": "2026-12-07-eod-48009299527-1",
+  "unifiedManifestSha256": "619815a49bc01d432a8c90987f50e6b70a37c46d3aa08588c12c49080797b4f9",
+  "evaluatedCount": 2610,
+  "eligibleCount": 46,
+  "selectedCount": 15,
+  "stageCounts": {
+    "Compressed": 3,
+    "Ready": 10,
+    "Trigger": 2
+  },
+  "rejectionReasonCounts": {
+    "aboveSma30w": 238,
+    "bar_session_mismatch": 2,
+    "clearRunway": 230,
+    "launchNotChased": 165,
+    "maSlopeTurn": 208,
+    "no_recent_52_to_104_week_base": 1904,
+    "notExtended": 73,
+    "recentBaseTight": 258,
+    "weeklyMaNear": 122,
+    "weekly_history_under_156_weeks": 172
+  },
+  "added": [],
+  "removed": [],
+  "previousSessionDate": "2026-12-04",
+  "selected": [
+    {
+      "ticker": "TXNM",
+      "stage": "Trigger",
+      "score": 86.6,
+      "baseWeeks": 68,
+      "baseDepthPct": 7.13,
+      "weeklyMaClusterPct": 1.52,
+      "recentBaseRangePct26w": 4.37,
+      "runwayPct": null,
+      "extensionPct": 2.39
+    },
+    {
+      "ticker": "NATL",
+      "stage": "Trigger",
+      "score": 77.5,
+      "baseWeeks": 66,
+      "baseDepthPct": 31.32,
+      "weeklyMaClusterPct": 4.29,
+      "recentBaseRangePct26w": 9.47,
+      "runwayPct": null,
+      "extensionPct": 7.24
+    },
+    {
+      "ticker": "ITW",
+      "stage": "Ready",
+      "score": 90.0,
+      "baseWeeks": 104,
+      "baseDepthPct": 29.19,
+      "weeklyMaClusterPct": 3.21,
+      "recentBaseRangePct26w": 16.65,
+      "runwayPct": null,
+      "extensionPct": 4.97
+    },
+    {
+      "ticker": "XEL",
+      "stage": "Ready",
+      "score": 90.0,
+      "baseWeeks": 86,
+      "baseDepthPct": 23.99,
+      "weeklyMaClusterPct": 1.82,
+      "recentBaseRangePct26w": 14.43,
+      "runwayPct": null,
+      "extensionPct": 4.75
+    },
+    {
+      "ticker": "TDY",
+      "stage": "Ready",
+      "score": 88.5,
+      "baseWeeks": 66,
+      "baseDepthPct": 30.77,
+      "weeklyMaClusterPct": 0.77,
+      "recentBaseRangePct26w": 12.88,
+      "runwayPct": null,
+      "extensionPct": 6.67
+    },
+    {
+      "ticker": "SWX",
+      "stage": "Ready",
+      "score": 87.0,
+      "baseWeeks": 65,
+      "baseDepthPct": 20.69,
+      "weeklyMaClusterPct": 1.16,
+      "recentBaseRangePct26w": 10.8,
+      "runwayPct": null,
+      "extensionPct": 0.55
+    },
+    {
+      "ticker": "AEE",
+      "stage": "Ready",
+      "score": 84.2,
+      "baseWeeks": 65,
+      "baseDepthPct": 19.5,
+      "weeklyMaClusterPct": 2.04,
+      "recentBaseRangePct26w": 15.4,
+      "runwayPct": null,
+      "extensionPct": 4.37
+    },
+    {
+      "ticker": "TRP",
+      "stage": "Ready",
+      "score": 83.1,
+      "baseWeeks": 56,
+      "baseDepthPct": 28.04,
+      "weeklyMaClusterPct": 1.71,
+      "recentBaseRangePct26w": 16.73,
+      "runwayPct": null,
+      "extensionPct": 5.65
+    },
+    {
+      "ticker": "NWN",
+      "stage": "Ready",
+      "score": 81.8,
+      "baseWeeks": 63,
+      "baseDepthPct": 25.9,
+      "weeklyMaClusterPct": 2.67,
+      "recentBaseRangePct26w": 11.26,
+      "runwayPct": null,
+      "extensionPct": 4.42
+    },
+    {
+      "ticker": "CPK",
+      "stage": "Ready",
+      "score": 80.8,
+      "baseWeeks": 87,
+      "baseDepthPct": 20.42,
+      "weeklyMaClusterPct": 4.84,
+      "recentBaseRangePct26w": 11.18,
+      "runwayPct": null,
+      "extensionPct": 4.31
+    },
+    {
+      "ticker": "NSC",
+      "stage": "Ready",
+      "score": 78.4,
+      "baseWeeks": 53,
+      "baseDepthPct": 23.21,
+      "weeklyMaClusterPct": 2.98,
+      "recentBaseRangePct26w": 14.78,
+      "runwayPct": null,
+      "extensionPct": 4.6
+    },
+    {
+      "ticker": "PKG",
+      "stage": "Ready",
+      "score": 73.5,
+      "baseWeeks": 68,
+      "baseDepthPct": 27.72,
+      "weeklyMaClusterPct": 5.72,
+      "recentBaseRangePct26w": 17.71,
+      "runwayPct": null,
+      "extensionPct": 3.51
+    },
+    {
+      "ticker": "ARCC",
+      "stage": "Compressed",
+      "score": 82.4,
+      "baseWeeks": 104,
+      "baseDepthPct": 27.01,
+      "weeklyMaClusterPct": 0.85,
+      "recentBaseRangePct26w": 10.03,
+      "runwayPct": null,
+      "extensionPct": 0.28
+    },
+    {
+      "ticker": "TSLX",
+      "stage": "Compressed",
+      "score": 80.3,
+      "baseWeeks": 101,
+      "baseDepthPct": 29.94,
+      "weeklyMaClusterPct": 1.26,
+      "recentBaseRangePct26w": 13.99,
+      "runwayPct": null,
+      "extensionPct": -0.52
+    },
+    {
+      "ticker": "OBDC",
+      "stage": "Compressed",
+      "score": 80.1,
+      "baseWeeks": 100,
+      "baseDepthPct": 25.24,
+      "weeklyMaClusterPct": 1.26,
+      "recentBaseRangePct26w": 11.03,
+      "runwayPct": null,
+      "extensionPct": 2.25
+    }
+  ],
+  "manualChartReviewComplete": false
+}
