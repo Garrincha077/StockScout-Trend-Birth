@@ -22,11 +22,13 @@ on:
   schedule:
     # Scheduled Actions run on the default branch, which can safely update
     # the existing production-branch refresh trigger after Unified EOD.
-    # Fallback slots after the existing 08:17 production refresher.
-    # Never compete with its ordinary on-time execution.
+    # Morning checks plus one late check for delayed Unified EOD activations.
+    # The reconciler checks the exact activation and reserves at most once.
     - cron: "37 9 * * 2-6"
       timezone: "Europe/Zagreb"
     - cron: "37 10 * * 2-6"
+      timezone: "Europe/Zagreb"
+    - cron: "47 18 * * 2-6"
       timezone: "Europe/Zagreb"
 
 permissions:

@@ -4,6 +4,12 @@ This file is the durable handoff for `Garrincha077/StockScout-Trend-Birth`.
 
 Update it after every meaningful code, workflow, data-contract, research-methodology or product-architecture change.
 
+## 2026-12-15 — Late check for the production publication reconciler
+
+- Proposed from controller `main` at `e3f62788ae7d11423edd7c51c144b688ffcd9520`. The December 14 Unified run began at 16:43 Zagreb on December 15 and cleared both the Pages and notification gates by 17:25. Both existing morning slots preceded that activation. No scheduled reconciler run appeared on December 15 before [the manual run](https://github.com/Garrincha077/StockScout-Trend-Birth/actions/runs/49596643282). GitHub marked the earlier 08:17 refresher as manually disabled.
+- Add one check at 18:47 Europe/Zagreb, Tuesday through Saturday. It uses the existing completed-session, exact-run, rollback, active-publisher and reservation checks. GitHub controls the schedule, so a delayed or missing tick still requires investigation.
+- Verification covers the existing reconcile/refresher regressions and schedule, permissions and concurrency checks. The draft uses pull-request validation and must be merged before the production schedule can change.
+
 ## 2026-11-30 — Consolidate exact activation reconciliation
 
 - Branch: `fix/reconciler-explicit-dispatch-20261130`, PR #78; reviewed starting head `6ade4d3ebfb815ba494c0e6e5746aba9a39168b8`. Selectively incorporates the source-identity and workflow-boundary improvements proposed in PR #77 (`0acb8f2e39cc8f8ddab324ceeb49253dc8d5d575`), retaining current authenticated API reads and reservation-before-dispatch ordering.
