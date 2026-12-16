@@ -1,15 +1,15 @@
 {
   "schemaVersion": "trend-birth-alerts-v1",
-  "sessionDate": "2026-12-14",
+  "sessionDate": "2026-12-15",
   "baselineOnly": false,
-  "readyCount": 6,
-  "triggerCount": 25,
-  "invalidatedCount": 7,
-  "dashboardUrl": "https://stockscout-trend-birth-review-lab.vercel.app/?snapshot=2026-12-14-eod-49579727977-1--c7bea43b89ec586c27de6a27d7065a7a3e84e354905a87213061e942884fe337",
+  "readyCount": 22,
+  "triggerCount": 11,
+  "invalidatedCount": 6,
+  "dashboardUrl": "https://stockscout-trend-birth-review-lab.vercel.app/?snapshot=2026-12-15-eod-49712854030-1--81f6b5205688d6cd318f8e1cba0cc97d01b7d0a05a13e7452f6c1cb2d6b73eff",
   "messages": [
     {
       "kind": "intelligence-eod",
-      "text": "📊 TREND BIRTH — JEDAN EOD SAŽETAK\nDatum: 2026-12-14\n📊 EOD setupi (Unified + watchlist)\n0/4: 1858 · 1/4: 401 · 2/4: 266 · 3/4: 32 · 4/4: 46\nAnalizirano 2603/2605; bez podataka 2\nUsporedba spremljenih EOD očitanja: 2026-12-11 → 2026-12-14\nZajednički evaluirano: 2579\nNova 4/4: 25 · Prelazak na 3/4: 8\nNapredovalo: 137 · Nazadovalo: 182\nStabilni 3+/4 (≥3 spremljena EOD očitanja): 30 · 4/4 (≥3 spremljena očitanja): 10\nZadnji padovi: iz 3+/4 53 · iz 4/4 24\nPovijesni ostanak u sljedećem spremljenom EOD očitanju: 3+/4 64.8% (7703 usporedbi) · 4/4 50.8% (4482 usporedbi)\nUsporedbe ne potvrđuju stanje u neopaženim burzovnim sesijama.\nNova 4/4 · cijeli univerzum (25): VTR, UDR, LFST, HAE, DG, LTC, MMS, BZ, SBC, ATRC, WELL, EAT, MANU, VLRS (+11 ostalih)\nNovi 3/4 · cijeli univerzum (8): HNI, MCK, KBR, RCL, LION, TNGX, ALGT, VVX\nKell/tracked 4/4 (25): VTR, UDR, EAT, HAE, UNFI, LFST, WELL, LTC, RELY, ATRC, ARQT, BR, OHI, DG (+11 ostalih)\nKell/tracked 3/4 (6): HNI, MCK, KBR, RCL, TNGX, ALGT\nKell/tracked invalidirani (7): MICC, PAYS, CHA, AGIO, FNKO, DHT, DOCS\nView dashboard: https://stockscout-trend-birth-review-lab.vercel.app/?snapshot=2026-12-14-eod-49579727977-1--c7bea43b89ec586c27de6a27d7065a7a3e84e354905a87213061e942884fe337"
+      "text": "📊 TREND BIRTH — JEDAN EOD SAŽETAK\nDatum: 2026-12-15\n📊 EOD setupi (Unified + watchlist)\n0/4: 1930 · 1/4: 355 · 2/4: 243 · 3/4: 45 · 4/4: 32\nAnalizirano 2605/2609; bez podataka 4\nUsporedba spremljenih EOD očitanja: 2026-12-14 → 2026-12-15\nZajednički evaluirano: 2592\nNova 4/4: 11 · Prelazak na 3/4: 26\nNapredovalo: 138 · Nazadovalo: 216\nStabilni 3+/4 (≥3 spremljena EOD očitanja): 30 · 4/4 (≥3 spremljena očitanja): 11\nZadnji padovi: iz 3+/4 37 · iz 4/4 25\nPovijesni ostanak u sljedećem spremljenom EOD očitanju: 3+/4 64.6% (7781 usporedbi) · 4/4 50.8% (4528 usporedbi)\nUsporedbe ne potvrđuju stanje u neopaženim burzovnim sesijama.\nNova 4/4 · cijeli univerzum (11): CURB, ETON, SGMT, SLDE, PLSE, HNGE, SMHI, ORKA, ANRO, SYRE, FNKO\nNovi 3/4 · cijeli univerzum (26): SYNA, FIGS, MOH, BWIN, OPCH, HAS, BEKE, ABNB, BJRI, ZBH (+16 ostalih)\nKell/tracked 4/4 (11): ETON, CURB, HNGE, SLDE, SGMT, PLSE, SMHI, ORKA, ANRO, SYRE, FNKO\nKell/tracked 3/4 (22): FIGS, MOH, SYNA, HAS, BWIN, ABNB, BJRI, ZBH, OPCH, GE (+12 ostalih)\nKell/tracked invalidirani (6): RLAY, LIFE, SWBI, LTM, IDT, MH\nView dashboard: https://stockscout-trend-birth-review-lab.vercel.app/?snapshot=2026-12-15-eod-49712854030-1--81f6b5205688d6cd318f8e1cba0cc97d01b7d0a05a13e7452f6c1cb2d6b73eff"
     }
   ],
   "v2": {
@@ -20,16 +20,16 @@
     "messages": [
       {
         "kind": "kell-daily",
-        "text": "⚡ KELL DAILY — new or improved setups\n\nKEYS · ema crossback · readiness 96\nFER · ema crossback · readiness 96\nNLY · ema crossback · readiness 96\nXMAX · ema crossback · readiness 96\nPROF · ema crossback · readiness 96\n\nView dashboard: https://stockscout-trend-birth-review-lab.vercel.app/?snapshot=2026-12-14-eod-49579727977-1--c7bea43b89ec586c27de6a27d7065a7a3e84e354905a87213061e942884fe337"
+        "text": "⚡ KELL DAILY — new or improved setups\n\nSRZN · ema crossback · readiness 96\nNP · ema crossback · readiness 96\nCRMD · ema crossback · readiness 96\nJBS · ema crossback · readiness 95\nAQN · ema crossback · readiness 95\n\nView dashboard: https://stockscout-trend-birth-review-lab.vercel.app/?snapshot=2026-12-15-eod-49712854030-1--81f6b5205688d6cd318f8e1cba0cc97d01b7d0a05a13e7452f6c1cb2d6b73eff"
       }
     ]
   },
-  "previousSessionDate": "2026-12-11",
-  "previousPath": "lab/data/kell-history/2026-12-11.json",
+  "previousSessionDate": "2026-12-14",
+  "previousPath": "lab/data/kell-history/2026-12-14.json",
   "source": {
-    "sessionDate": "2026-12-14",
-    "runId": "2026-12-14-eod-49579727977-1",
-    "unifiedManifestSha256": "a51d083869650e8916572cf32acb52ae3ff26f5602983e2d40a78438057442c1"
+    "sessionDate": "2026-12-15",
+    "runId": "2026-12-15-eod-49712854030-1",
+    "unifiedManifestSha256": "963c8bb5c0f65e5dbefbd9025c441623d4225e8843402d4dea4c81eae1f2f5c1"
   },
-  "reviewSnapshotId": "2026-12-14-eod-49579727977-1--c7bea43b89ec586c27de6a27d7065a7a3e84e354905a87213061e942884fe337"
+  "reviewSnapshotId": "2026-12-15-eod-49712854030-1--81f6b5205688d6cd318f8e1cba0cc97d01b7d0a05a13e7452f6c1cb2d6b73eff"
 }

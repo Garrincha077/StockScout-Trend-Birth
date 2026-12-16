@@ -1,5 +1,5 @@
 {
-  "candidateCount": 1866,
+  "candidateCount": 1965,
   "checks": {
     "layerSeparation": {
       "examples": [],
@@ -10,48 +10,48 @@
       "mismatchCount": 0,
       "signals": {
         "kell_52w_high": {
-          "checked": 1415,
-          "matched": 1415,
+          "checked": 1524,
+          "matched": 1524,
           "mismatched": 0
         },
         "kell_bull_snort": {
-          "checked": 1866,
-          "matched": 1866,
+          "checked": 1965,
+          "matched": 1965,
           "mismatched": 0
         },
         "kell_doubler_ytd": {
-          "checked": 1850,
-          "matched": 1850,
+          "checked": 1947,
+          "matched": 1947,
           "mismatched": 0
         },
         "kell_gapper": {
-          "checked": 1866,
-          "matched": 1866,
+          "checked": 1965,
+          "matched": 1965,
           "mismatched": 0
         },
         "kell_momentum_3m_50": {
-          "checked": 1865,
-          "matched": 1865,
+          "checked": 1964,
+          "matched": 1964,
           "mismatched": 0
         },
         "kell_rs_leader": {
-          "checked": 1866,
-          "matched": 1866,
+          "checked": 1965,
+          "matched": 1965,
           "mismatched": 0
         },
         "kell_rvol_3x": {
-          "checked": 1866,
-          "matched": 1866,
+          "checked": 1965,
+          "matched": 1965,
           "mismatched": 0
         },
         "kell_strength_on_down_day": {
-          "checked": 1433,
-          "matched": 1433,
+          "checked": 1545,
+          "matched": 1545,
           "mismatched": 0
         },
         "kell_unusual_volume": {
-          "checked": 1866,
-          "matched": 1866,
+          "checked": 1965,
+          "matched": 1965,
           "mismatched": 0
         }
       }
@@ -59,141 +59,71 @@
     "setupQuality": {
       "emaCrossbackSupport": {
         "distribution": {
-          "clean_support": 9,
+          "clean_support": 2,
           "deep_undercut_gt_1atr": 0,
           "failed_hold": 0,
-          "normal_wick_le_0_5atr": 3,
-          "recovering_wick_0_5_to_1atr": 1
+          "normal_wick_le_0_5atr": 4,
+          "recovering_wick_0_5_to_1atr": 0
         },
         "largestUndercuts": [
           {
-            "closeLocationPct": 81.4,
-            "closeVsLowerEmaPct": 1.33,
-            "closeVsMidpointPct": 1.24,
+            "closeLocationPct": 85.3,
+            "closeVsLowerEmaPct": 0.91,
+            "closeVsMidpointPct": 0.54,
             "grade": "strong",
-            "penetrationPct": -4.04,
+            "penetrationPct": -1.62,
             "stage": "ema_crossback",
-            "ticker": "XMAX",
-            "undercutAtr": 0.66
+            "ticker": "NP",
+            "undercutAtr": 0.4
           },
           {
-            "closeLocationPct": 67.1,
-            "closeVsLowerEmaPct": 2.92,
-            "closeVsMidpointPct": 2.48,
+            "closeLocationPct": 80.4,
+            "closeVsLowerEmaPct": 5.42,
+            "closeVsMidpointPct": 5.29,
             "grade": "strong",
-            "penetrationPct": -1.34,
+            "penetrationPct": -1.95,
             "stage": "ema_crossback",
-            "ticker": "PROF",
-            "undercutAtr": 0.15
+            "ticker": "CRMD",
+            "undercutAtr": 0.28
           },
           {
-            "closeLocationPct": 89.5,
-            "closeVsLowerEmaPct": 2.84,
-            "closeVsMidpointPct": 2.73,
+            "closeLocationPct": 56.5,
+            "closeVsLowerEmaPct": 2.58,
+            "closeVsMidpointPct": 1.97,
             "grade": "strong",
-            "penetrationPct": -0.4,
+            "penetrationPct": -1.36,
             "stage": "ema_crossback",
-            "ticker": "ESRT",
+            "ticker": "SRZN",
+            "undercutAtr": 0.21
+          },
+          {
+            "closeLocationPct": 74.1,
+            "closeVsLowerEmaPct": 0.63,
+            "closeVsMidpointPct": 0.48,
+            "grade": "strong",
+            "penetrationPct": -0.1,
+            "stage": "ema_crossback",
+            "ticker": "GSAT",
             "undercutAtr": 0.12
           },
           {
-            "closeLocationPct": 78.1,
-            "closeVsLowerEmaPct": 5.14,
-            "closeVsMidpointPct": 4.85,
+            "closeLocationPct": 70.7,
+            "closeVsLowerEmaPct": 5.9,
+            "closeVsMidpointPct": 5.22,
             "grade": "strong",
-            "penetrationPct": -0.05,
+            "penetrationPct": 2.19,
             "stage": "ema_crossback",
-            "ticker": "TIGO",
-            "undercutAtr": 0.01
+            "ticker": "JBS",
+            "undercutAtr": 0.0
           },
           {
             "closeLocationPct": 70.6,
-            "closeVsLowerEmaPct": 0.19,
-            "closeVsMidpointPct": 0.14,
+            "closeVsLowerEmaPct": 1.59,
+            "closeVsMidpointPct": 1.22,
             "grade": "strong",
-            "penetrationPct": 0.0,
+            "penetrationPct": 0.55,
             "stage": "ema_crossback",
-            "ticker": "BWIN",
-            "undercutAtr": 0.0
-          },
-          {
-            "closeLocationPct": 62.4,
-            "closeVsLowerEmaPct": 3.1,
-            "closeVsMidpointPct": 3.02,
-            "grade": "strong",
-            "penetrationPct": 0.5,
-            "stage": "ema_crossback",
-            "ticker": "KEYS",
-            "undercutAtr": 0.0
-          },
-          {
-            "closeLocationPct": 80.5,
-            "closeVsLowerEmaPct": 6.41,
-            "closeVsMidpointPct": 5.74,
-            "grade": "strong",
-            "penetrationPct": 2.23,
-            "stage": "ema_crossback",
-            "ticker": "AERO",
-            "undercutAtr": 0.0
-          },
-          {
-            "closeLocationPct": 66.7,
-            "closeVsLowerEmaPct": 1.75,
-            "closeVsMidpointPct": 1.31,
-            "grade": "strong",
-            "penetrationPct": 0.82,
-            "stage": "ema_crossback",
-            "ticker": "FER",
-            "undercutAtr": 0.0
-          },
-          {
-            "closeLocationPct": 54.1,
-            "closeVsLowerEmaPct": 1.67,
-            "closeVsMidpointPct": 1.48,
-            "grade": "strong",
-            "penetrationPct": 0.53,
-            "stage": "ema_crossback",
-            "ticker": "NLY",
-            "undercutAtr": 0.0
-          },
-          {
-            "closeLocationPct": 98.9,
-            "closeVsLowerEmaPct": 5.09,
-            "closeVsMidpointPct": 4.81,
-            "grade": "strong",
-            "penetrationPct": 1.05,
-            "stage": "ema_crossback",
-            "ticker": "LI",
-            "undercutAtr": 0.0
-          },
-          {
-            "closeLocationPct": 83.3,
-            "closeVsLowerEmaPct": 2.87,
-            "closeVsMidpointPct": 2.6,
-            "grade": "strong",
-            "penetrationPct": 0.62,
-            "stage": "ema_crossback",
-            "ticker": "RRR",
-            "undercutAtr": 0.0
-          },
-          {
-            "closeLocationPct": 72.2,
-            "closeVsLowerEmaPct": 3.18,
-            "closeVsMidpointPct": 2.93,
-            "grade": "strong",
-            "penetrationPct": 0.45,
-            "stage": "ema_crossback",
-            "ticker": "GPI",
-            "undercutAtr": 0.0
-          },
-          {
-            "closeLocationPct": 51.4,
-            "closeVsLowerEmaPct": 2.49,
-            "closeVsMidpointPct": 2.02,
-            "grade": "strong",
-            "penetrationPct": 0.79,
-            "stage": "ema_crossback",
-            "ticker": "ANGO",
+            "ticker": "AQN",
             "undercutAtr": 0.0
           }
         ],
@@ -210,8 +140,8 @@
         "kell_base_n_break": {
           "borderline": 0,
           "contradiction": 0,
-          "strong": 24,
-          "total": 24
+          "strong": 17,
+          "total": 17
         },
         "kell_buyable_gap_proxy": {
           "borderline": 0,
@@ -222,310 +152,178 @@
         "kell_ema_crossback": {
           "borderline": 0,
           "contradiction": 0,
-          "strong": 13,
-          "total": 13
+          "strong": 6,
+          "total": 6
         },
         "kell_wedge_pop": {
           "borderline": 0,
           "contradiction": 0,
-          "strong": 68,
-          "total": 68
+          "strong": 28,
+          "total": 28
         }
       },
       "softQualityFlags": {
         "counts": {
-          "kell_buyable_gap_proxy:weak_gap_close": 1,
-          "kell_wedge_pop:pre_pop_drift_up_gt_3pct": 2,
-          "kell_wedge_pop:weak_pop_close_location": 21
+          "kell_wedge_pop:pre_pop_drift_up_gt_3pct": 1,
+          "kell_wedge_pop:weak_pop_close_location": 13
         },
         "examples": [
           {
             "evidence": {
-              "closeLocationPct": 40.5,
-              "prePop9dPct": -12.08
+              "closeLocationPct": 38.3,
+              "prePop9dPct": 1.56
             },
             "flags": [
               "weak_pop_close_location"
             ],
             "setup": "kell_wedge_pop",
             "stage": "wedge_pop",
-            "ticker": "ORKA"
+            "ticker": "TSN"
           },
           {
             "evidence": {
-              "closeLocationPct": 54.5,
-              "prePop9dPct": -0.16
+              "closeLocationPct": 33.7,
+              "prePop9dPct": -3.31
             },
             "flags": [
               "weak_pop_close_location"
             ],
             "setup": "kell_wedge_pop",
             "stage": "wedge_pop",
-            "ticker": "PTC"
+            "ticker": "ANET"
           },
           {
             "evidence": {
-              "closeLocationPct": 49.3,
-              "prePop9dPct": -3.29
+              "closeLocationPct": 20.0,
+              "prePop9dPct": 0.3
             },
             "flags": [
               "weak_pop_close_location"
             ],
             "setup": "kell_wedge_pop",
             "stage": "wedge_pop",
-            "ticker": "SRZN"
+            "ticker": "LNTH"
           },
           {
             "evidence": {
-              "closeLocationPct": 23.7,
-              "prePop9dPct": -5.73
+              "closeLocationPct": 54.2,
+              "prePop9dPct": 0.44
             },
             "flags": [
               "weak_pop_close_location"
             ],
             "setup": "kell_wedge_pop",
             "stage": "wedge_pop",
-            "ticker": "SYRE"
+            "ticker": "IOT"
           },
           {
             "evidence": {
-              "closeLocationPct": 38.6,
-              "gapHeldPct": 57.1
+              "closeLocationPct": 14.0,
+              "prePop9dPct": 6.4
             },
             "flags": [
-              "weak_gap_close"
-            ],
-            "setup": "kell_buyable_gap_proxy",
-            "stage": "trend_ema_support",
-            "ticker": "MICC"
-          },
-          {
-            "evidence": {
-              "closeLocationPct": 47.3,
-              "prePop9dPct": -5.47
-            },
-            "flags": [
+              "pre_pop_drift_up_gt_3pct",
               "weak_pop_close_location"
             ],
             "setup": "kell_wedge_pop",
             "stage": "wedge_pop",
-            "ticker": "WDC"
-          },
-          {
-            "evidence": {
-              "closeLocationPct": 30.2,
-              "prePop9dPct": -0.86
-            },
-            "flags": [
-              "weak_pop_close_location"
-            ],
-            "setup": "kell_wedge_pop",
-            "stage": "wedge_pop",
-            "ticker": "RMD"
-          },
-          {
-            "evidence": {
-              "closeLocationPct": 8.3,
-              "prePop9dPct": 0.31
-            },
-            "flags": [
-              "weak_pop_close_location"
-            ],
-            "setup": "kell_wedge_pop",
-            "stage": "wedge_pop",
-            "ticker": "SUI"
-          },
-          {
-            "evidence": {
-              "closeLocationPct": 95.6,
-              "prePop9dPct": 8.8
-            },
-            "flags": [
-              "pre_pop_drift_up_gt_3pct"
-            ],
-            "setup": "kell_wedge_pop",
-            "stage": "wedge_pop",
-            "ticker": "VCYT"
-          },
-          {
-            "evidence": {
-              "closeLocationPct": 43.0,
-              "prePop9dPct": 0.66
-            },
-            "flags": [
-              "weak_pop_close_location"
-            ],
-            "setup": "kell_wedge_pop",
-            "stage": "wedge_pop",
-            "ticker": "MKC"
-          },
-          {
-            "evidence": {
-              "closeLocationPct": 53.1,
-              "prePop9dPct": -1.9
-            },
-            "flags": [
-              "weak_pop_close_location"
-            ],
-            "setup": "kell_wedge_pop",
-            "stage": "wedge_pop",
-            "ticker": "PECO"
-          },
-          {
-            "evidence": {
-              "closeLocationPct": 41.2,
-              "prePop9dPct": -0.77
-            },
-            "flags": [
-              "weak_pop_close_location"
-            ],
-            "setup": "kell_wedge_pop",
-            "stage": "wedge_pop",
-            "ticker": "NXP"
-          },
-          {
-            "evidence": {
-              "closeLocationPct": 32.2,
-              "prePop9dPct": -2.44
-            },
-            "flags": [
-              "weak_pop_close_location"
-            ],
-            "setup": "kell_wedge_pop",
-            "stage": "wedge_pop",
-            "ticker": "IBKR"
-          },
-          {
-            "evidence": {
-              "closeLocationPct": 13.4,
-              "prePop9dPct": -0.19
-            },
-            "flags": [
-              "weak_pop_close_location"
-            ],
-            "setup": "kell_wedge_pop",
-            "stage": "wedge_pop",
-            "ticker": "CRMD"
-          },
-          {
-            "evidence": {
-              "closeLocationPct": 52.0,
-              "prePop9dPct": -1.29
-            },
-            "flags": [
-              "weak_pop_close_location"
-            ],
-            "setup": "kell_wedge_pop",
-            "stage": "wedge_pop",
-            "ticker": "GLPI"
-          },
-          {
-            "evidence": {
-              "closeLocationPct": 83.1,
-              "prePop9dPct": 3.86
-            },
-            "flags": [
-              "pre_pop_drift_up_gt_3pct"
-            ],
-            "setup": "kell_wedge_pop",
-            "stage": "wedge_pop",
-            "ticker": "DGII"
-          },
-          {
-            "evidence": {
-              "closeLocationPct": 33.3,
-              "prePop9dPct": -1.7
-            },
-            "flags": [
-              "weak_pop_close_location"
-            ],
-            "setup": "kell_wedge_pop",
-            "stage": "wedge_pop",
-            "ticker": "NUV"
+            "ticker": "TXG"
           },
           {
             "evidence": {
               "closeLocationPct": 18.2,
-              "prePop9dPct": 1.0
+              "prePop9dPct": -3.51
             },
             "flags": [
               "weak_pop_close_location"
             ],
             "setup": "kell_wedge_pop",
             "stage": "wedge_pop",
-            "ticker": "MNSO"
+            "ticker": "TLN"
           },
           {
             "evidence": {
-              "closeLocationPct": 15.6,
-              "prePop9dPct": -7.85
+              "closeLocationPct": 53.5,
+              "prePop9dPct": 2.75
             },
             "flags": [
               "weak_pop_close_location"
             ],
             "setup": "kell_wedge_pop",
             "stage": "wedge_pop",
-            "ticker": "CRVS"
+            "ticker": "NTCT"
           },
           {
             "evidence": {
-              "closeLocationPct": 18.6,
-              "prePop9dPct": -4.52
+              "closeLocationPct": 38.8,
+              "prePop9dPct": -5.9
             },
             "flags": [
               "weak_pop_close_location"
             ],
             "setup": "kell_wedge_pop",
             "stage": "wedge_pop",
-            "ticker": "SVV"
+            "ticker": "IPGP"
           },
           {
             "evidence": {
-              "closeLocationPct": 33.3,
-              "prePop9dPct": -7.06
+              "closeLocationPct": 28.2,
+              "prePop9dPct": -6.37
             },
             "flags": [
               "weak_pop_close_location"
             ],
             "setup": "kell_wedge_pop",
             "stage": "wedge_pop",
-            "ticker": "AVR"
+            "ticker": "LASR"
           },
           {
             "evidence": {
-              "closeLocationPct": 48.3,
-              "prePop9dPct": -2.74
+              "closeLocationPct": 43.7,
+              "prePop9dPct": -1.75
             },
             "flags": [
               "weak_pop_close_location"
             ],
             "setup": "kell_wedge_pop",
             "stage": "wedge_pop",
-            "ticker": "PAM"
+            "ticker": "HRMY"
           },
           {
             "evidence": {
-              "closeLocationPct": 46.7,
-              "prePop9dPct": -3.48
+              "closeLocationPct": 54.9,
+              "prePop9dPct": -2.95
             },
             "flags": [
               "weak_pop_close_location"
             ],
             "setup": "kell_wedge_pop",
             "stage": "wedge_pop",
-            "ticker": "CCAP"
+            "ticker": "EFXT"
           },
           {
             "evidence": {
-              "closeLocationPct": 36.4,
-              "prePop9dPct": -2.37
+              "closeLocationPct": 50.8,
+              "prePop9dPct": 0.83
             },
             "flags": [
               "weak_pop_close_location"
             ],
             "setup": "kell_wedge_pop",
             "stage": "wedge_pop",
-            "ticker": "RWAY"
+            "ticker": "UHS"
+          },
+          {
+            "evidence": {
+              "closeLocationPct": 46.5,
+              "prePop9dPct": -0.7
+            },
+            "flags": [
+              "weak_pop_close_location"
+            ],
+            "setup": "kell_wedge_pop",
+            "stage": "wedge_pop",
+            "ticker": "CTNM"
           }
         ],
         "note": "These are non-canonical execution-quality observations. They do not downgrade an otherwise structurally valid Kell setup."
@@ -540,8 +338,8 @@
   "modelVersion": "kell-overlay-v5-quality-readiness-context",
   "schemaVersion": "kell-signal-validation-v1",
   "source": {
-    "runId": "2026-12-14-eod-49579727977-1",
-    "sessionDate": "2026-12-14"
+    "runId": "2026-12-15-eod-49712854030-1",
+    "sessionDate": "2026-12-15"
   },
   "universePreserved": true
 }
