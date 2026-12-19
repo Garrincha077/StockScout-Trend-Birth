@@ -1,15 +1,15 @@
 {
   "schemaVersion": "trend-birth-alerts-v1",
-  "sessionDate": "2026-12-17",
+  "sessionDate": "2026-12-18",
   "baselineOnly": false,
-  "readyCount": 8,
-  "triggerCount": 35,
-  "invalidatedCount": 9,
-  "dashboardUrl": "https://stockscout-trend-birth-review-lab.vercel.app/?snapshot=2026-12-17-eod-50197234455-1--5a3e5e128c669a21a8d2bc3021cbd82125565507ffd2f7f607bcc53adc77be56",
+  "readyCount": 32,
+  "triggerCount": 52,
+  "invalidatedCount": 12,
+  "dashboardUrl": "https://stockscout-trend-birth-review-lab.vercel.app/?snapshot=2026-12-18-eod-50421356851-1--74a70b04b9bc8365431cf5932a460fc2454e9a44f8357ec89b46f27a3d896f46",
   "messages": [
     {
       "kind": "intelligence-eod",
-      "text": "📊 TREND BIRTH — JEDAN EOD SAŽETAK\nDatum: 2026-12-17\n📊 EOD setupi (Unified + watchlist)\n0/4: 1985 · 1/4: 325 · 2/4: 259 · 3/4: 20 · 4/4: 56\nAnalizirano 2645/2648; bez podataka 3\nUsporedba spremljenih EOD očitanja: 2026-12-16 → 2026-12-17\nZajednički evaluirano: 2603\nNova 4/4: 35 · Prelazak na 3/4: 8\nNapredovalo: 122 · Nazadovalo: 98\nStabilni 3+/4 (≥3 spremljena EOD očitanja): 30 · 4/4 (≥3 spremljena očitanja): 12\nZadnji padovi: iz 3+/4 27 · iz 4/4 13\nPovijesni ostanak u sljedećem spremljenom EOD očitanju: 3+/4 64.5% (7925 usporedbi) · 4/4 50.9% (4594 usporedbi)\nUsporedbe ne potvrđuju stanje u neopaženim burzovnim sesijama.\nNova 4/4 · cijeli univerzum (35): FLGT, HUM, CDW, FROG, WAT, PACS, SLG, IOT, PAY, DG, NEO, ATHM, IQV, DYN (+21 ostalih)\nNovi 3/4 · cijeli univerzum (8): VSTM, TMO, DHR, XMTR, VRSK, MEDP, NABL, REAL\nKell/tracked 4/4 (35): CDW, FROG, HUM, WAT, PACS, IOT, SLG, PAY, VAC, SONO, CVLT, IQV, FLGT, NEO (+21 ostalih)\nKell/tracked 3/4 (8): OABI, VSTM, TMO, DHR, XMTR, VRSK, MEDP, NABL\nKell/tracked invalidirani (9): HNGE, SYRE, ARQT, PI, ANRO, AVAH, MANE, DNTH, SYNA\nView dashboard: https://stockscout-trend-birth-review-lab.vercel.app/?snapshot=2026-12-17-eod-50197234455-1--5a3e5e128c669a21a8d2bc3021cbd82125565507ffd2f7f607bcc53adc77be56"
+      "text": "📊 TREND BIRTH — JEDAN EOD SAŽETAK\nDatum: 2026-12-18\n📊 EOD setupi (Unified + watchlist)\n0/4: 1986 · 1/4: 324 · 2/4: 223 · 3/4: 46 · 4/4: 88\nAnalizirano 2667/2669; bez podataka 2\nUsporedba spremljenih EOD očitanja: 2026-12-17 → 2026-12-18\nZajednički evaluirano: 2637\nNova 4/4: 52 · Prelazak na 3/4: 33\nNapredovalo: 174 · Nazadovalo: 95\nStabilni 3+/4 (≥3 spremljena EOD očitanja): 30 · 4/4 (≥3 spremljena očitanja): 10\nZadnji padovi: iz 3+/4 18 · iz 4/4 20\nPovijesni ostanak u sljedećem spremljenom EOD očitanju: 3+/4 64.7% (8001 usporedbi) · 4/4 51.1% (4650 usporedbi)\nUsporedbe ne potvrđuju stanje u neopaženim burzovnim sesijama.\nNova 4/4 · cijeli univerzum (52): SEZL, MRNA, APG, ALC, KNTK, ENR, CR, TIC, TASK, BJRI, TRGP, TRNS, TDY, KD (+38 ostalih)\nNovi 3/4 · cijeli univerzum (33): AMRX, SUNB, EEFT, KR, IBTA, HQY, NUE, PRGO, IHS, CCC (+23 ostalih)\nKell/tracked 4/4 (52): CON, COKE, MRNA, TPC, TRGP, SEZL, APG, KNTK, PLUS, HCA, TASK, ENR, TDY, KD (+38 ostalih)\nKell/tracked 3/4 (32): AMRX, NUE, KR, PRGO, SUNB, IBTA, HQY, EEFT, IHS, GM (+22 ostalih)\nKell/tracked invalidirani (12): RELY, ZETA, BOOM, THC, SLDE, CPAY, UDR, ETON, SUPN, TBI (+2 ostalih)\nView dashboard: https://stockscout-trend-birth-review-lab.vercel.app/?snapshot=2026-12-18-eod-50421356851-1--74a70b04b9bc8365431cf5932a460fc2454e9a44f8357ec89b46f27a3d896f46"
     }
   ],
   "v2": {
@@ -19,17 +19,21 @@
     "kellDailyCount": 5,
     "messages": [
       {
+        "kind": "weekly",
+        "text": "🌱 WEEKLY BIRTH — early trend shortlist\n15 candidates\n\nTXNM · Trigger · 70W base · 1.72% MA · blue sky\nFTV · Trigger · 57W base · 5.76% MA · blue sky\nMGRC · Ready · 104W base · 4.66% MA · blue sky\nTDY · Ready · 68W base · 1.89% MA · blue sky\nDUK · Ready · 68W base · 2.81% MA · blue sky\nFTS · Ready · 63W base · 2.73% MA · blue sky\nWEC · Ready · 62W base · 3.4% MA · blue sky\nWM · Ready · 69W base · 4.67% MA · blue sky\nYUM · Ready · 71W base · 5.16% MA · blue sky\nCB · Ready · 52W base · 5.72% MA · blue sky\nSO · Compressed · 88W base · 1.3% MA · blue sky\nXEL · Compressed · 84W base · 1.08% MA · blue sky\nTEL · Compressed · 74W base · 0.9% MA · blue sky\nPEN · Compressed · 57W base · 0.66% MA · blue sky\nSNN · Compressed · 86W base · 3.11% MA · blue sky\n\nView dashboard: https://stockscout-trend-birth-review-lab.vercel.app/?snapshot=2026-12-18-eod-50421356851-1--74a70b04b9bc8365431cf5932a460fc2454e9a44f8357ec89b46f27a3d896f46"
+      },
+      {
         "kind": "kell-daily",
-        "text": "⚡ KELL DAILY — new or improved setups\n\nANIP · ema crossback · readiness 96\nGLPI · ema crossback · readiness 96\nNSIT · ema crossback · readiness 96\nSUN · ema crossback · readiness 96\nTJX · ema crossback · readiness 96\n\nView dashboard: https://stockscout-trend-birth-review-lab.vercel.app/?snapshot=2026-12-17-eod-50197234455-1--5a3e5e128c669a21a8d2bc3021cbd82125565507ffd2f7f607bcc53adc77be56"
+        "text": "⚡ KELL DAILY — new or improved setups\n\nOMER · ema crossback · readiness 96\nARDX · ema crossback · readiness 96\nALHC · ema crossback · readiness 96\nCOLL · ema crossback · readiness 96\nPKE · ema crossback · readiness 96\n\nView dashboard: https://stockscout-trend-birth-review-lab.vercel.app/?snapshot=2026-12-18-eod-50421356851-1--74a70b04b9bc8365431cf5932a460fc2454e9a44f8357ec89b46f27a3d896f46"
       }
     ]
   },
-  "previousSessionDate": "2026-12-16",
-  "previousPath": "lab/data/kell-history/2026-12-16.json",
+  "previousSessionDate": "2026-12-17",
+  "previousPath": "lab/data/kell-history/2026-12-17.json",
   "source": {
-    "sessionDate": "2026-12-17",
-    "runId": "2026-12-17-eod-50197234455-1",
-    "unifiedManifestSha256": "ee4d6ca99932a1bc0c5c07d457189936aff093c02b1bea7956ed4070fe4f95b6"
+    "sessionDate": "2026-12-18",
+    "runId": "2026-12-18-eod-50421356851-1",
+    "unifiedManifestSha256": "7a3635af49de077152daacf6c7d7f15116da5e3b45eea3d01dd4943a34219455"
   },
-  "reviewSnapshotId": "2026-12-17-eod-50197234455-1--5a3e5e128c669a21a8d2bc3021cbd82125565507ffd2f7f607bcc53adc77be56"
+  "reviewSnapshotId": "2026-12-18-eod-50421356851-1--74a70b04b9bc8365431cf5932a460fc2454e9a44f8357ec89b46f27a3d896f46"
 }
