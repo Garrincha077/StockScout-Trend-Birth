@@ -892,14 +892,14 @@
     }
   },
   "source": {
-    "runId": "2026-12-18-eod-50421356851-1",
-    "sessionDate": "2026-12-18",
-    "unifiedManifestSha256": "7a3635af49de077152daacf6c7d7f15116da5e3b45eea3d01dd4943a34219455"
+    "runId": "2026-12-21-eod-50957874349-1",
+    "sessionDate": "2026-12-21",
+    "unifiedManifestSha256": "b0f80c136b326897e08014007f0578afe586f43b21e736688e8ed9140305d348"
   },
   "summary": {
     "acceptedPrecisionPct": 88.5,
     "addedFromBaseline": 0,
-    "availableSessionCount": 63,
+    "availableSessionCount": 64,
     "baselinePredicted": 26,
     "currentPredicted": 26,
     "evaluated": 28,
@@ -917,7 +917,7 @@
     "observedFalseNegatives": 2,
     "observedFalsePositives": 3,
     "positiveRecallPct": 92.0,
-    "rawSnapshotSessionCount": 56,
+    "rawSnapshotSessionCount": 57,
     "rescoredRowCount": 4,
     "reviewed": 28,
     "sessionsWithFalseNegatives": 1,
