@@ -1,15 +1,15 @@
 {
   "schemaVersion": "trend-birth-alerts-v1",
-  "sessionDate": "2026-12-21",
+  "sessionDate": "2026-12-22",
   "baselineOnly": false,
-  "readyCount": 46,
+  "readyCount": 38,
   "triggerCount": 60,
   "invalidatedCount": 11,
-  "dashboardUrl": "https://stockscout-trend-birth-review-lab.vercel.app/?snapshot=2026-12-21-eod-50957874349-1--a4f7c1992c47107c9ed3fd93c03853170779261bb0d68d9eadc120a9c210b7e6",
+  "dashboardUrl": "https://stockscout-trend-birth-review-lab.vercel.app/?snapshot=2026-12-22-eod-51221351050-1--4ed69e0518616993d868e0d1c7bd84d594821083870e209c5a279c8a3cf17943",
   "messages": [
     {
       "kind": "intelligence-eod",
-      "text": "📊 TREND BIRTH — JEDAN EOD SAŽETAK\nDatum: 2026-12-21\n📊 EOD setupi (Unified + watchlist)\n0/4: 1984 · 1/4: 328 · 2/4: 145 · 3/4: 76 · 4/4: 123\nAnalizirano 2656/2658; bez podataka 2\nUsporedba spremljenih EOD očitanja: 2026-12-18 → 2026-12-21\nZajednički evaluirano: 2633\nNova 4/4: 61 · Prelazak na 3/4: 50\nNapredovalo: 154 · Nazadovalo: 118\nStabilni 3+/4 (≥3 spremljena EOD očitanja): 45 · 4/4 (≥3 spremljena očitanja): 24\nZadnji padovi: iz 3+/4 29 · iz 4/4 26\nPovijesni ostanak u sljedećem spremljenom EOD očitanju: 3+/4 64.9% (8135 usporedbi) · 4/4 51.4% (4738 usporedbi)\nUsporedbe ne potvrđuju stanje u neopaženim burzovnim sesijama.\nNova 4/4 · cijeli univerzum (61): HQY, PTRN, WDFC, EEFT, OKE, PBA, FOXA, MPLX, FOX, RMD, SUNB, SOLV, DOC, RXO (+47 ostalih)\nNovi 3/4 · cijeli univerzum (50): RDN, ABT, HRI, CAH, SPGI, PRME, CMCO, MSA, MGRC, CWK (+40 ostalih)\nKell/tracked 4/4 (60): PBA, PTRN, FOXA, HQY, FOX, OKE, EEFT, WDFC, MPLX, RXO, PD, MTCH, SLDE, GH (+46 ostalih)\nKell/tracked 3/4 (46): CAH, SPGI, ABT, HRI, HSIC, RDN, PRME, CMCO, MSA, MGRC (+36 ostalih)\nKell/tracked invalidirani (11): SONO, SHOP, PACS, NEO, DHR, MAIN, TDG, XMTR, FTRE, VSEC (+1 ostalih)\nView dashboard: https://stockscout-trend-birth-review-lab.vercel.app/?snapshot=2026-12-21-eod-50957874349-1--a4f7c1992c47107c9ed3fd93c03853170779261bb0d68d9eadc120a9c210b7e6"
+      "text": "📊 TREND BIRTH — JEDAN EOD SAŽETAK\nDatum: 2026-12-22\n📊 EOD setupi (Unified + watchlist)\n0/4: 1941 · 1/4: 320 · 2/4: 132 · 3/4: 105 · 4/4: 144\nAnalizirano 2642/2646; bez podataka 4\nUsporedba spremljenih EOD očitanja: 2026-12-21 → 2026-12-22\nZajednički evaluirano: 2633\nNova 4/4: 59 · Prelazak na 3/4: 40\nNapredovalo: 173 · Nazadovalo: 95\nStabilni 3+/4 (≥3 spremljena EOD očitanja): 90 · 4/4 (≥3 spremljena očitanja): 43\nZadnji padovi: iz 3+/4 29 · iz 4/4 38\nPovijesni ostanak u sljedećem spremljenom EOD očitanju: 3+/4 65.4% (8334 usporedbi) · 4/4 51.9% (4861 usporedbi)\nUsporedbe ne potvrđuju stanje u neopaženim burzovnim sesijama.\nNova 4/4 · cijeli univerzum (59): CME, MSA, MA, AMPH, VRSK, AMH, COR, ADP, EXPD, IBTA, KBR, SVV, DG, PRGO (+45 ostalih)\nNovi 3/4 · cijeli univerzum (40): BAX, ELS, VIA, PGR, BAM, MO, ABBV, ESNT, ALL, ALV (+30 ostalih)\nKell/tracked 4/4 (60): CME, MA, AMPH, COR, VRSK, EXPD, KBR, ADP, MSA, IBTA, AMH, APPN, PRGO, ZETA (+46 ostalih)\nKell/tracked 3/4 (38): VIA, PGR, BAM, MO, ABBV, ELS, ESNT, ALL, NSC, ALV (+28 ostalih)\nKell/tracked invalidirani (11): SMC, FOXA, HCA, FOX, ALC, ATNI, UHS, PANL, MANE, BOOM (+1 ostalih)\nView dashboard: https://stockscout-trend-birth-review-lab.vercel.app/?snapshot=2026-12-22-eod-51221351050-1--4ed69e0518616993d868e0d1c7bd84d594821083870e209c5a279c8a3cf17943"
     }
   ],
   "v2": {
@@ -20,16 +20,16 @@
     "messages": [
       {
         "kind": "kell-daily",
-        "text": "⚡ KELL DAILY — new or improved setups\n\nSWKS · ema crossback · readiness 96\nHQY · ema crossback · readiness 96\nGFS · ema crossback · readiness 96\nBN · ema crossback · readiness 96\nRQI · ema crossback · readiness 96\n\nView dashboard: https://stockscout-trend-birth-review-lab.vercel.app/?snapshot=2026-12-21-eod-50957874349-1--a4f7c1992c47107c9ed3fd93c03853170779261bb0d68d9eadc120a9c210b7e6"
+        "text": "⚡ KELL DAILY — new or improved setups\n\nMOG.A · ema crossback · readiness 96\nBSAC · ema crossback · readiness 96\nURI · ema crossback · readiness 96\nTXN · ema crossback · readiness 96\nPINS · ema crossback · readiness 96\n\nView dashboard: https://stockscout-trend-birth-review-lab.vercel.app/?snapshot=2026-12-22-eod-51221351050-1--4ed69e0518616993d868e0d1c7bd84d594821083870e209c5a279c8a3cf17943"
       }
     ]
   },
-  "previousSessionDate": "2026-12-18",
-  "previousPath": "lab/data/kell-history/2026-12-18.json",
+  "previousSessionDate": "2026-12-21",
+  "previousPath": "lab/data/kell-history/2026-12-21.json",
   "source": {
-    "sessionDate": "2026-12-21",
-    "runId": "2026-12-21-eod-50957874349-1",
-    "unifiedManifestSha256": "b0f80c136b326897e08014007f0578afe586f43b21e736688e8ed9140305d348"
+    "sessionDate": "2026-12-22",
+    "runId": "2026-12-22-eod-51221351050-1",
+    "unifiedManifestSha256": "063954041a0ea057ab62a973b039ca732ad9b46f8d0dc7a0e0090b568694c87e"
   },
-  "reviewSnapshotId": "2026-12-21-eod-50957874349-1--a4f7c1992c47107c9ed3fd93c03853170779261bb0d68d9eadc120a9c210b7e6"
+  "reviewSnapshotId": "2026-12-22-eod-51221351050-1--4ed69e0518616993d868e0d1c7bd84d594821083870e209c5a279c8a3cf17943"
 }
