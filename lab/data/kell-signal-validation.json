@@ -1,5 +1,5 @@
 {
-  "candidateCount": 2041,
+  "candidateCount": 2100,
   "checks": {
     "layerSeparation": {
       "examples": [],
@@ -10,48 +10,48 @@
       "mismatchCount": 0,
       "signals": {
         "kell_52w_high": {
-          "checked": 1558,
-          "matched": 1558,
+          "checked": 1585,
+          "matched": 1585,
           "mismatched": 0
         },
         "kell_bull_snort": {
-          "checked": 2041,
-          "matched": 2041,
+          "checked": 2100,
+          "matched": 2100,
           "mismatched": 0
         },
         "kell_doubler_ytd": {
-          "checked": 2026,
-          "matched": 2026,
+          "checked": 2082,
+          "matched": 2082,
           "mismatched": 0
         },
         "kell_gapper": {
-          "checked": 2041,
-          "matched": 2041,
+          "checked": 2100,
+          "matched": 2100,
           "mismatched": 0
         },
         "kell_momentum_3m_50": {
-          "checked": 2041,
-          "matched": 2041,
+          "checked": 2100,
+          "matched": 2100,
           "mismatched": 0
         },
         "kell_rs_leader": {
-          "checked": 2041,
-          "matched": 2041,
+          "checked": 2100,
+          "matched": 2100,
           "mismatched": 0
         },
         "kell_rvol_3x": {
-          "checked": 2041,
-          "matched": 2041,
+          "checked": 2100,
+          "matched": 2100,
           "mismatched": 0
         },
         "kell_strength_on_down_day": {
-          "checked": 1573,
-          "matched": 1573,
+          "checked": 1603,
+          "matched": 1603,
           "mismatched": 0
         },
         "kell_unusual_volume": {
-          "checked": 2041,
-          "matched": 2041,
+          "checked": 2100,
+          "matched": 2100,
           "mismatched": 0
         }
       }
@@ -59,801 +59,561 @@
     "setupQuality": {
       "emaCrossbackSupport": {
         "distribution": {
-          "clean_support": 54,
-          "deep_undercut_gt_1atr": 1,
+          "clean_support": 47,
+          "deep_undercut_gt_1atr": 0,
           "failed_hold": 0,
-          "normal_wick_le_0_5atr": 22,
-          "recovering_wick_0_5_to_1atr": 2
+          "normal_wick_le_0_5atr": 8,
+          "recovering_wick_0_5_to_1atr": 0
         },
         "largestUndercuts": [
           {
-            "closeLocationPct": 99.5,
-            "closeVsLowerEmaPct": 21.4,
-            "closeVsMidpointPct": 18.32,
-            "grade": "borderline",
-            "penetrationPct": -14.21,
-            "stage": "ema_crossback",
-            "ticker": "RFIL",
-            "undercutAtr": 1.48
-          },
-          {
-            "closeLocationPct": 82.3,
-            "closeVsLowerEmaPct": -0.43,
-            "closeVsMidpointPct": -0.78,
-            "grade": "borderline",
-            "penetrationPct": -1.87,
-            "stage": "ema_crossback",
-            "ticker": "SBS",
-            "undercutAtr": 0.71
-          },
-          {
-            "closeLocationPct": 88.1,
-            "closeVsLowerEmaPct": 0.81,
-            "closeVsMidpointPct": 0.56,
-            "grade": "strong",
-            "penetrationPct": -3.3,
-            "stage": "ema_crossback",
-            "ticker": "CMCO",
-            "undercutAtr": 0.52
-          },
-          {
-            "closeLocationPct": 95.2,
-            "closeVsLowerEmaPct": 0.02,
-            "closeVsMidpointPct": 0.0,
-            "grade": "strong",
-            "penetrationPct": -1.49,
-            "stage": "ema_crossback",
-            "ticker": "XPO",
-            "undercutAtr": 0.4
-          },
-          {
-            "closeLocationPct": 86.1,
-            "closeVsLowerEmaPct": 1.48,
-            "closeVsMidpointPct": 1.37,
-            "grade": "strong",
-            "penetrationPct": -2.6,
-            "stage": "ema_crossback",
-            "ticker": "DOCN",
-            "undercutAtr": 0.39
-          },
-          {
-            "closeLocationPct": 48.6,
-            "closeVsLowerEmaPct": 0.04,
-            "closeVsMidpointPct": -0.1,
-            "grade": "strong",
-            "penetrationPct": -0.86,
-            "stage": "ema_crossback",
-            "ticker": "BCH",
-            "undercutAtr": 0.39
-          },
-          {
-            "closeLocationPct": 99.4,
-            "closeVsLowerEmaPct": 0.98,
-            "closeVsMidpointPct": 0.94,
-            "grade": "strong",
-            "penetrationPct": -0.75,
-            "stage": "ema_crossback",
-            "ticker": "EGP",
-            "undercutAtr": 0.38
-          },
-          {
-            "closeLocationPct": 63.5,
-            "closeVsLowerEmaPct": 0.31,
-            "closeVsMidpointPct": 0.23,
-            "grade": "strong",
-            "penetrationPct": -0.61,
-            "stage": "ema_crossback",
-            "ticker": "DTK",
-            "undercutAtr": 0.32
-          },
-          {
-            "closeLocationPct": 63.2,
-            "closeVsLowerEmaPct": 0.13,
-            "closeVsMidpointPct": -0.02,
+            "closeLocationPct": 72.2,
+            "closeVsLowerEmaPct": 0.79,
+            "closeVsMidpointPct": 0.5,
             "grade": "strong",
             "penetrationPct": -0.64,
             "stage": "ema_crossback",
-            "ticker": "BSAC",
-            "undercutAtr": 0.29
+            "ticker": "EXG",
+            "undercutAtr": 0.34
           },
           {
-            "closeLocationPct": 86.3,
-            "closeVsLowerEmaPct": 1.45,
-            "closeVsMidpointPct": 1.15,
+            "closeLocationPct": 88.9,
+            "closeVsLowerEmaPct": 0.84,
+            "closeVsMidpointPct": 0.79,
             "grade": "strong",
-            "penetrationPct": -0.87,
+            "penetrationPct": -0.37,
             "stage": "ema_crossback",
-            "ticker": "GRC",
-            "undercutAtr": 0.28
+            "ticker": "TU",
+            "undercutAtr": 0.16
           },
           {
-            "closeLocationPct": 83.8,
-            "closeVsLowerEmaPct": 0.61,
-            "closeVsMidpointPct": 0.1,
+            "closeLocationPct": 73.6,
+            "closeVsLowerEmaPct": 0.51,
+            "closeVsMidpointPct": 0.51,
             "grade": "strong",
-            "penetrationPct": -0.56,
+            "penetrationPct": -0.3,
             "stage": "ema_crossback",
-            "ticker": "BWA",
-            "undercutAtr": 0.2
-          },
-          {
-            "closeLocationPct": 49.5,
-            "closeVsLowerEmaPct": 0.31,
-            "closeVsMidpointPct": -0.12,
-            "grade": "strong",
-            "penetrationPct": -0.39,
-            "stage": "ema_crossback",
-            "ticker": "RIO",
-            "undercutAtr": 0.19
-          },
-          {
-            "closeLocationPct": 53.7,
-            "closeVsLowerEmaPct": 0.15,
-            "closeVsMidpointPct": -0.24,
-            "grade": "strong",
-            "penetrationPct": -0.41,
-            "stage": "ema_crossback",
-            "ticker": "MLI",
-            "undercutAtr": 0.19
-          },
-          {
-            "closeLocationPct": 95.5,
-            "closeVsLowerEmaPct": 1.16,
-            "closeVsMidpointPct": 0.93,
-            "grade": "strong",
-            "penetrationPct": -0.58,
-            "stage": "ema_crossback",
-            "ticker": "MOG.A",
-            "undercutAtr": 0.18
-          },
-          {
-            "closeLocationPct": 98.1,
-            "closeVsLowerEmaPct": 2.16,
-            "closeVsMidpointPct": 1.88,
-            "grade": "strong",
-            "penetrationPct": -0.44,
-            "stage": "ema_crossback",
-            "ticker": "CMI",
+            "ticker": "SMA",
             "undercutAtr": 0.15
           },
           {
-            "closeLocationPct": 53.2,
-            "closeVsLowerEmaPct": 0.29,
-            "closeVsMidpointPct": 0.27,
-            "grade": "strong",
-            "penetrationPct": -0.69,
-            "stage": "ema_crossback",
-            "ticker": "VC",
-            "undercutAtr": 0.15
-          },
-          {
-            "closeLocationPct": 51.8,
+            "closeLocationPct": 54.1,
             "closeVsLowerEmaPct": 0.71,
-            "closeVsMidpointPct": 0.56,
+            "closeVsMidpointPct": 0.68,
             "grade": "strong",
-            "penetrationPct": -0.65,
+            "penetrationPct": -0.43,
             "stage": "ema_crossback",
-            "ticker": "CVLG",
-            "undercutAtr": 0.15
-          },
-          {
-            "closeLocationPct": 56.7,
-            "closeVsLowerEmaPct": 0.83,
-            "closeVsMidpointPct": 0.69,
-            "grade": "strong",
-            "penetrationPct": -0.5,
-            "stage": "ema_crossback",
-            "ticker": "ADMA",
-            "undercutAtr": 0.15
-          },
-          {
-            "closeLocationPct": 78.6,
-            "closeVsLowerEmaPct": 0.79,
-            "closeVsMidpointPct": 0.37,
-            "grade": "strong",
-            "penetrationPct": -0.31,
-            "stage": "ema_crossback",
-            "ticker": "LECO",
-            "undercutAtr": 0.12
-          },
-          {
-            "closeLocationPct": 92.8,
-            "closeVsLowerEmaPct": 2.27,
-            "closeVsMidpointPct": 1.68,
-            "grade": "strong",
-            "penetrationPct": -0.57,
-            "stage": "ema_crossback",
-            "ticker": "NXPI",
+            "ticker": "TGTX",
             "undercutAtr": 0.11
           },
           {
-            "closeLocationPct": 90.6,
-            "closeVsLowerEmaPct": 1.52,
-            "closeVsMidpointPct": 1.29,
+            "closeLocationPct": 90.1,
+            "closeVsLowerEmaPct": 1.17,
+            "closeVsMidpointPct": 0.94,
+            "grade": "strong",
+            "penetrationPct": -0.26,
+            "stage": "ema_crossback",
+            "ticker": "BAM",
+            "undercutAtr": 0.09
+          },
+          {
+            "closeLocationPct": 55.7,
+            "closeVsLowerEmaPct": 0.69,
+            "closeVsMidpointPct": 0.44,
+            "grade": "strong",
+            "penetrationPct": -0.35,
+            "stage": "ema_crossback",
+            "ticker": "MCFT",
+            "undercutAtr": 0.09
+          },
+          {
+            "closeLocationPct": 90.7,
+            "closeVsLowerEmaPct": 1.36,
+            "closeVsMidpointPct": 1.19,
             "grade": "strong",
             "penetrationPct": -0.21,
             "stage": "ema_crossback",
-            "ticker": "EPAM",
+            "ticker": "ICUI",
             "undercutAtr": 0.07
           },
           {
-            "closeLocationPct": 83.7,
-            "closeVsLowerEmaPct": 1.64,
-            "closeVsMidpointPct": 1.37,
+            "closeLocationPct": 95.1,
+            "closeVsLowerEmaPct": 6.61,
+            "closeVsMidpointPct": 5.52,
             "grade": "strong",
-            "penetrationPct": -0.27,
+            "penetrationPct": 2.05,
             "stage": "ema_crossback",
-            "ticker": "ON",
-            "undercutAtr": 0.05
-          },
-          {
-            "closeLocationPct": 86.6,
-            "closeVsLowerEmaPct": 1.35,
-            "closeVsMidpointPct": 1.15,
-            "grade": "strong",
-            "penetrationPct": -0.08,
-            "stage": "ema_crossback",
-            "ticker": "LFUS",
-            "undercutAtr": 0.02
-          },
-          {
-            "closeLocationPct": 72.7,
-            "closeVsLowerEmaPct": 0.88,
-            "closeVsMidpointPct": 0.61,
-            "grade": "strong",
-            "penetrationPct": -0.02,
-            "stage": "ema_crossback",
-            "ticker": "CWK",
-            "undercutAtr": 0.01
-          },
-          {
-            "closeLocationPct": 80.0,
-            "closeVsLowerEmaPct": 2.35,
-            "closeVsMidpointPct": 1.94,
-            "grade": "strong",
-            "penetrationPct": 0.49,
-            "stage": "ema_crossback",
-            "ticker": "BHC",
+            "ticker": "SEI",
             "undercutAtr": 0.0
           },
           {
-            "closeLocationPct": 66.6,
-            "closeVsLowerEmaPct": 1.29,
-            "closeVsMidpointPct": 1.19,
+            "closeLocationPct": 73.0,
+            "closeVsLowerEmaPct": 2.87,
+            "closeVsMidpointPct": 2.41,
             "grade": "strong",
-            "penetrationPct": 0.56,
+            "penetrationPct": 1.83,
             "stage": "ema_crossback",
-            "ticker": "CME",
+            "ticker": "VRSK",
             "undercutAtr": 0.0
           },
           {
-            "closeLocationPct": 82.9,
-            "closeVsLowerEmaPct": 3.64,
-            "closeVsMidpointPct": 3.04,
+            "closeLocationPct": 57.3,
+            "closeVsLowerEmaPct": 2.75,
+            "closeVsMidpointPct": 2.34,
             "grade": "strong",
-            "penetrationPct": 1.15,
+            "penetrationPct": 1.6,
             "stage": "ema_crossback",
-            "ticker": "IOT",
-            "undercutAtr": 0.0
-          },
-          {
-            "closeLocationPct": 90.3,
-            "closeVsLowerEmaPct": 2.81,
-            "closeVsMidpointPct": 2.53,
-            "grade": "strong",
-            "penetrationPct": -0.01,
-            "stage": "ema_crossback",
-            "ticker": "TXN",
-            "undercutAtr": 0.0
-          },
-          {
-            "closeLocationPct": 86.6,
-            "closeVsLowerEmaPct": 4.49,
-            "closeVsMidpointPct": 3.71,
-            "grade": "strong",
-            "penetrationPct": 0.09,
-            "stage": "ema_crossback",
-            "ticker": "ICLR",
+            "ticker": "DRI",
             "undercutAtr": 0.0
           },
           {
             "closeLocationPct": 97.9,
-            "closeVsLowerEmaPct": 5.41,
-            "closeVsMidpointPct": 4.47,
+            "closeVsLowerEmaPct": 0.84,
+            "closeVsMidpointPct": 0.74,
             "grade": "strong",
-            "penetrationPct": 0.54,
+            "penetrationPct": 0.24,
             "stage": "ema_crossback",
-            "ticker": "BE",
+            "ticker": "EXPD",
             "undercutAtr": 0.0
           },
           {
-            "closeLocationPct": 85.3,
-            "closeVsLowerEmaPct": 6.54,
-            "closeVsMidpointPct": 4.6,
+            "closeLocationPct": 83.7,
+            "closeVsLowerEmaPct": 1.21,
+            "closeVsMidpointPct": 1.21,
             "grade": "strong",
-            "penetrationPct": 3.24,
+            "penetrationPct": 0.38,
             "stage": "ema_crossback",
-            "ticker": "WDC",
+            "ticker": "MRSH",
             "undercutAtr": 0.0
           },
           {
-            "closeLocationPct": 82.1,
-            "closeVsLowerEmaPct": 2.3,
-            "closeVsMidpointPct": 1.87,
+            "closeLocationPct": 56.0,
+            "closeVsLowerEmaPct": 3.22,
+            "closeVsMidpointPct": 2.94,
             "grade": "strong",
-            "penetrationPct": 1.68,
+            "penetrationPct": 0.95,
             "stage": "ema_crossback",
-            "ticker": "SONY",
+            "ticker": "SIBN",
             "undercutAtr": 0.0
           },
           {
-            "closeLocationPct": 88.2,
-            "closeVsLowerEmaPct": 1.99,
-            "closeVsMidpointPct": 1.89,
+            "closeLocationPct": 70.5,
+            "closeVsLowerEmaPct": 3.05,
+            "closeVsMidpointPct": 2.29,
             "grade": "strong",
-            "penetrationPct": 0.8,
+            "penetrationPct": 2.31,
             "stage": "ema_crossback",
-            "ticker": "MA",
-            "undercutAtr": 0.0
-          },
-          {
-            "closeLocationPct": 54.9,
-            "closeVsLowerEmaPct": 4.67,
-            "closeVsMidpointPct": 4.46,
-            "grade": "strong",
-            "penetrationPct": 1.37,
-            "stage": "ema_crossback",
-            "ticker": "AMPH",
-            "undercutAtr": 0.0
-          },
-          {
-            "closeLocationPct": 52.2,
-            "closeVsLowerEmaPct": 1.51,
-            "closeVsMidpointPct": 0.93,
-            "grade": "strong",
-            "penetrationPct": 0.9,
-            "stage": "ema_crossback",
-            "ticker": "FWONA",
-            "undercutAtr": 0.0
-          },
-          {
-            "closeLocationPct": 63.8,
-            "closeVsLowerEmaPct": 1.76,
-            "closeVsMidpointPct": 1.73,
-            "grade": "strong",
-            "penetrationPct": 0.77,
-            "stage": "ema_crossback",
-            "ticker": "URI",
-            "undercutAtr": 0.0
-          },
-          {
-            "closeLocationPct": 98.7,
-            "closeVsLowerEmaPct": 2.93,
-            "closeVsMidpointPct": 2.26,
-            "grade": "strong",
-            "penetrationPct": 0.63,
-            "stage": "ema_crossback",
-            "ticker": "KN",
-            "undercutAtr": 0.0
-          },
-          {
-            "closeLocationPct": 91.3,
-            "closeVsLowerEmaPct": 2.67,
-            "closeVsMidpointPct": 2.49,
-            "grade": "strong",
-            "penetrationPct": 0.64,
-            "stage": "ema_crossback",
-            "ticker": "SUI",
-            "undercutAtr": 0.0
-          },
-          {
-            "closeLocationPct": 70.0,
-            "closeVsLowerEmaPct": 2.5,
-            "closeVsMidpointPct": 2.2,
-            "grade": "strong",
-            "penetrationPct": 0.85,
-            "stage": "ema_crossback",
-            "ticker": "PAGP",
-            "undercutAtr": 0.0
-          },
-          {
-            "closeLocationPct": 55.5,
-            "closeVsLowerEmaPct": 3.71,
-            "closeVsMidpointPct": 3.41,
-            "grade": "strong",
-            "penetrationPct": 1.56,
-            "stage": "ema_crossback",
-            "ticker": "PINS",
+            "ticker": "CAE",
             "undercutAtr": 0.0
           },
           {
             "closeLocationPct": 91.4,
-            "closeVsLowerEmaPct": 1.86,
-            "closeVsMidpointPct": 1.7,
+            "closeVsLowerEmaPct": 1.6,
+            "closeVsMidpointPct": 1.24,
             "grade": "strong",
-            "penetrationPct": 0.49,
+            "penetrationPct": 0.67,
             "stage": "ema_crossback",
-            "ticker": "CNH",
+            "ticker": "MICC",
             "undercutAtr": 0.0
           },
           {
-            "closeLocationPct": 84.1,
-            "closeVsLowerEmaPct": 1.98,
-            "closeVsMidpointPct": 1.67,
-            "grade": "strong",
-            "penetrationPct": 0.27,
-            "stage": "ema_crossback",
-            "ticker": "MSA",
-            "undercutAtr": 0.0
-          },
-          {
-            "closeLocationPct": 90.3,
-            "closeVsLowerEmaPct": 7.17,
-            "closeVsMidpointPct": 5.63,
-            "grade": "strong",
-            "penetrationPct": 3.0,
-            "stage": "ema_crossback",
-            "ticker": "ALGM",
-            "undercutAtr": 0.0
-          },
-          {
-            "closeLocationPct": 97.0,
-            "closeVsLowerEmaPct": 4.17,
-            "closeVsMidpointPct": 3.37,
-            "grade": "strong",
-            "penetrationPct": 2.29,
-            "stage": "ema_crossback",
-            "ticker": "STM",
-            "undercutAtr": 0.0
-          },
-          {
-            "closeLocationPct": 79.8,
-            "closeVsLowerEmaPct": 3.68,
-            "closeVsMidpointPct": 2.78,
-            "grade": "strong",
-            "penetrationPct": 0.33,
-            "stage": "ema_crossback",
-            "ticker": "AMSC",
-            "undercutAtr": 0.0
-          },
-          {
-            "closeLocationPct": 72.9,
-            "closeVsLowerEmaPct": 6.66,
-            "closeVsMidpointPct": 4.71,
-            "grade": "strong",
-            "penetrationPct": 3.89,
-            "stage": "ema_crossback",
-            "ticker": "SITM",
-            "undercutAtr": 0.0
-          },
-          {
-            "closeLocationPct": 76.9,
-            "closeVsLowerEmaPct": 2.23,
+            "closeLocationPct": 56.7,
+            "closeVsLowerEmaPct": 2.05,
             "closeVsMidpointPct": 1.85,
             "grade": "strong",
-            "penetrationPct": 0.78,
+            "penetrationPct": 1.05,
             "stage": "ema_crossback",
-            "ticker": "SNX",
+            "ticker": "SU",
             "undercutAtr": 0.0
           },
           {
-            "closeLocationPct": 87.3,
-            "closeVsLowerEmaPct": 1.36,
-            "closeVsMidpointPct": 1.34,
-            "grade": "strong",
-            "penetrationPct": 0.04,
-            "stage": "ema_crossback",
-            "ticker": "WCC",
-            "undercutAtr": 0.0
-          },
-          {
-            "closeLocationPct": 73.6,
-            "closeVsLowerEmaPct": 2.49,
-            "closeVsMidpointPct": 2.46,
-            "grade": "strong",
-            "penetrationPct": 0.51,
-            "stage": "ema_crossback",
-            "ticker": "TAL",
-            "undercutAtr": 0.0
-          },
-          {
-            "closeLocationPct": 93.6,
-            "closeVsLowerEmaPct": 6.77,
-            "closeVsMidpointPct": 6.41,
-            "grade": "strong",
-            "penetrationPct": 1.32,
-            "stage": "ema_crossback",
-            "ticker": "MCHP",
-            "undercutAtr": 0.0
-          },
-          {
-            "closeLocationPct": 69.9,
-            "closeVsLowerEmaPct": 2.38,
-            "closeVsMidpointPct": 1.91,
-            "grade": "strong",
-            "penetrationPct": 0.94,
-            "stage": "ema_crossback",
-            "ticker": "DGII",
-            "undercutAtr": 0.0
-          },
-          {
-            "closeLocationPct": 66.7,
+            "closeLocationPct": 99.5,
             "closeVsLowerEmaPct": 2.45,
-            "closeVsMidpointPct": 2.27,
+            "closeVsMidpointPct": 2.17,
             "grade": "strong",
-            "penetrationPct": 0.9,
+            "penetrationPct": 0.28,
             "stage": "ema_crossback",
-            "ticker": "PAA",
+            "ticker": "CP",
             "undercutAtr": 0.0
           },
           {
-            "closeLocationPct": 88.0,
-            "closeVsLowerEmaPct": 2.7,
-            "closeVsMidpointPct": 2.32,
+            "closeLocationPct": 96.4,
+            "closeVsLowerEmaPct": 2.8,
+            "closeVsMidpointPct": 2.38,
             "grade": "strong",
-            "penetrationPct": 1.58,
+            "penetrationPct": 1.46,
             "stage": "ema_crossback",
-            "ticker": "MT",
+            "ticker": "HR",
             "undercutAtr": 0.0
           },
           {
-            "closeLocationPct": 93.8,
-            "closeVsLowerEmaPct": 6.81,
-            "closeVsMidpointPct": 5.77,
+            "closeLocationPct": 94.1,
+            "closeVsLowerEmaPct": 0.71,
+            "closeVsMidpointPct": 0.61,
             "grade": "strong",
-            "penetrationPct": 2.54,
+            "penetrationPct": 0.17,
             "stage": "ema_crossback",
-            "ticker": "HLIT",
+            "ticker": "FTS",
             "undercutAtr": 0.0
           },
           {
-            "closeLocationPct": 71.8,
-            "closeVsLowerEmaPct": 1.83,
-            "closeVsMidpointPct": 1.61,
+            "closeLocationPct": 72.3,
+            "closeVsLowerEmaPct": 1.36,
+            "closeVsMidpointPct": 1.3,
             "grade": "strong",
-            "penetrationPct": 1.09,
+            "penetrationPct": 0.65,
             "stage": "ema_crossback",
-            "ticker": "NTST",
+            "ticker": "OMC",
             "undercutAtr": 0.0
           },
           {
-            "closeLocationPct": 83.8,
-            "closeVsLowerEmaPct": 2.92,
-            "closeVsMidpointPct": 2.42,
+            "closeLocationPct": 63.2,
+            "closeVsLowerEmaPct": 0.82,
+            "closeVsMidpointPct": 0.63,
             "grade": "strong",
-            "penetrationPct": 0.75,
+            "penetrationPct": 0.16,
             "stage": "ema_crossback",
-            "ticker": "NVT",
+            "ticker": "GIB",
             "undercutAtr": 0.0
           },
           {
-            "closeLocationPct": 85.7,
-            "closeVsLowerEmaPct": 2.08,
-            "closeVsMidpointPct": 1.8,
+            "closeLocationPct": 92.5,
+            "closeVsLowerEmaPct": 2.11,
+            "closeVsMidpointPct": 1.85,
             "grade": "strong",
-            "penetrationPct": 1.35,
+            "penetrationPct": 0.8,
             "stage": "ema_crossback",
-            "ticker": "AEG",
+            "ticker": "AMH",
             "undercutAtr": 0.0
           },
           {
-            "closeLocationPct": 47.9,
-            "closeVsLowerEmaPct": 2.72,
-            "closeVsMidpointPct": 1.22,
+            "closeLocationPct": 88.7,
+            "closeVsLowerEmaPct": 1.26,
+            "closeVsMidpointPct": 1.17,
             "grade": "strong",
             "penetrationPct": 0.08,
             "stage": "ema_crossback",
-            "ticker": "MPWR",
+            "ticker": "DCI",
             "undercutAtr": 0.0
           },
           {
-            "closeLocationPct": 87.9,
-            "closeVsLowerEmaPct": 1.69,
-            "closeVsMidpointPct": 1.51,
+            "closeLocationPct": 70.7,
+            "closeVsLowerEmaPct": 1.09,
+            "closeVsMidpointPct": 1.0,
             "grade": "strong",
-            "penetrationPct": 0.29,
+            "penetrationPct": 0.64,
             "stage": "ema_crossback",
-            "ticker": "DAC",
+            "ticker": "EPR",
             "undercutAtr": 0.0
           },
           {
-            "closeLocationPct": 84.0,
-            "closeVsLowerEmaPct": 3.07,
-            "closeVsMidpointPct": 2.68,
+            "closeLocationPct": 75.9,
+            "closeVsLowerEmaPct": 1.96,
+            "closeVsMidpointPct": 1.78,
             "grade": "strong",
-            "penetrationPct": 0.51,
+            "penetrationPct": 0.92,
             "stage": "ema_crossback",
-            "ticker": "POWL",
+            "ticker": "WDS",
             "undercutAtr": 0.0
           },
           {
-            "closeLocationPct": 90.9,
-            "closeVsLowerEmaPct": 13.9,
-            "closeVsMidpointPct": 10.77,
+            "closeLocationPct": 78.0,
+            "closeVsLowerEmaPct": 0.8,
+            "closeVsMidpointPct": 0.79,
             "grade": "strong",
-            "penetrationPct": 6.61,
+            "penetrationPct": 0.11,
             "stage": "ema_crossback",
-            "ticker": "OSS",
+            "ticker": "EMA",
+            "undercutAtr": 0.0
+          },
+          {
+            "closeLocationPct": 69.7,
+            "closeVsLowerEmaPct": 1.79,
+            "closeVsMidpointPct": 1.78,
+            "grade": "strong",
+            "penetrationPct": 0.92,
+            "stage": "ema_crossback",
+            "ticker": "TYG",
+            "undercutAtr": 0.0
+          },
+          {
+            "closeLocationPct": 84.8,
+            "closeVsLowerEmaPct": 2.05,
+            "closeVsMidpointPct": 1.9,
+            "grade": "strong",
+            "penetrationPct": 0.24,
+            "stage": "ema_crossback",
+            "ticker": "TARS",
+            "undercutAtr": 0.0
+          },
+          {
+            "closeLocationPct": 81.8,
+            "closeVsLowerEmaPct": 3.91,
+            "closeVsMidpointPct": 3.46,
+            "grade": "strong",
+            "penetrationPct": 0.48,
+            "stage": "ema_crossback",
+            "ticker": "WTTR",
+            "undercutAtr": 0.0
+          },
+          {
+            "closeLocationPct": 93.0,
+            "closeVsLowerEmaPct": 1.91,
+            "closeVsMidpointPct": 1.76,
+            "grade": "strong",
+            "penetrationPct": 0.73,
+            "stage": "ema_crossback",
+            "ticker": "ALV",
+            "undercutAtr": 0.0
+          },
+          {
+            "closeLocationPct": 86.5,
+            "closeVsLowerEmaPct": 5.25,
+            "closeVsMidpointPct": 4.38,
+            "grade": "strong",
+            "penetrationPct": 1.56,
+            "stage": "ema_crossback",
+            "ticker": "MTZ",
+            "undercutAtr": 0.0
+          },
+          {
+            "closeLocationPct": 73.2,
+            "closeVsLowerEmaPct": 1.94,
+            "closeVsMidpointPct": 1.42,
+            "grade": "strong",
+            "penetrationPct": 0.61,
+            "stage": "ema_crossback",
+            "ticker": "CNQ",
+            "undercutAtr": 0.0
+          },
+          {
+            "closeLocationPct": 64.2,
+            "closeVsLowerEmaPct": 1.55,
+            "closeVsMidpointPct": 1.34,
+            "grade": "strong",
+            "penetrationPct": 1.09,
+            "stage": "ema_crossback",
+            "ticker": "D",
+            "undercutAtr": 0.0
+          },
+          {
+            "closeLocationPct": 57.0,
+            "closeVsLowerEmaPct": 2.0,
+            "closeVsMidpointPct": 1.44,
+            "grade": "strong",
+            "penetrationPct": 1.16,
+            "stage": "ema_crossback",
+            "ticker": "EOG",
+            "undercutAtr": 0.0
+          },
+          {
+            "closeLocationPct": 72.4,
+            "closeVsLowerEmaPct": 2.25,
+            "closeVsMidpointPct": 1.81,
+            "grade": "strong",
+            "penetrationPct": 1.35,
+            "stage": "ema_crossback",
+            "ticker": "CVX",
+            "undercutAtr": 0.0
+          },
+          {
+            "closeLocationPct": 83.0,
+            "closeVsLowerEmaPct": 1.19,
+            "closeVsMidpointPct": 0.96,
+            "grade": "strong",
+            "penetrationPct": 0.63,
+            "stage": "ema_crossback",
+            "ticker": "XEL",
+            "undercutAtr": 0.0
+          },
+          {
+            "closeLocationPct": 45.8,
+            "closeVsLowerEmaPct": 1.08,
+            "closeVsMidpointPct": 0.56,
+            "grade": "strong",
+            "penetrationPct": 0.56,
+            "stage": "ema_crossback",
+            "ticker": "BP",
+            "undercutAtr": 0.0
+          },
+          {
+            "closeLocationPct": 78.7,
+            "closeVsLowerEmaPct": 3.09,
+            "closeVsMidpointPct": 2.64,
+            "grade": "strong",
+            "penetrationPct": 1.31,
+            "stage": "ema_crossback",
+            "ticker": "STLD",
+            "undercutAtr": 0.0
+          },
+          {
+            "closeLocationPct": 81.4,
+            "closeVsLowerEmaPct": 2.14,
+            "closeVsMidpointPct": 1.59,
+            "grade": "strong",
+            "penetrationPct": 0.93,
+            "stage": "ema_crossback",
+            "ticker": "XOM",
+            "undercutAtr": 0.0
+          },
+          {
+            "closeLocationPct": 96.6,
+            "closeVsLowerEmaPct": 1.96,
+            "closeVsMidpointPct": 1.61,
+            "grade": "strong",
+            "penetrationPct": 0.83,
+            "stage": "ema_crossback",
+            "ticker": "FDX",
+            "undercutAtr": 0.0
+          },
+          {
+            "closeLocationPct": 100.0,
+            "closeVsLowerEmaPct": 2.03,
+            "closeVsMidpointPct": 1.55,
+            "grade": "strong",
+            "penetrationPct": 1.3,
+            "stage": "ema_crossback",
+            "ticker": "NWG",
+            "undercutAtr": 0.0
+          },
+          {
+            "closeLocationPct": 54.1,
+            "closeVsLowerEmaPct": 0.53,
+            "closeVsMidpointPct": 0.34,
+            "grade": "strong",
+            "penetrationPct": 0.11,
+            "stage": "ema_crossback",
+            "ticker": "VICI",
+            "undercutAtr": 0.0
+          },
+          {
+            "closeLocationPct": 83.2,
+            "closeVsLowerEmaPct": 0.94,
+            "closeVsMidpointPct": 0.81,
+            "grade": "strong",
+            "penetrationPct": 0.3,
+            "stage": "ema_crossback",
+            "ticker": "CMS",
+            "undercutAtr": 0.0
+          },
+          {
+            "closeLocationPct": 91.3,
+            "closeVsLowerEmaPct": 1.2,
+            "closeVsMidpointPct": 1.11,
+            "grade": "strong",
+            "penetrationPct": 0.13,
+            "stage": "ema_crossback",
+            "ticker": "GNTX",
+            "undercutAtr": 0.0
+          },
+          {
+            "closeLocationPct": 100.0,
+            "closeVsLowerEmaPct": 2.14,
+            "closeVsMidpointPct": 1.7,
+            "grade": "strong",
+            "penetrationPct": -0.01,
+            "stage": "ema_crossback",
+            "ticker": "LKQ",
+            "undercutAtr": 0.0
+          },
+          {
+            "closeLocationPct": 51.6,
+            "closeVsLowerEmaPct": 2.09,
+            "closeVsMidpointPct": 1.83,
+            "grade": "strong",
+            "penetrationPct": 1.33,
+            "stage": "ema_crossback",
+            "ticker": "EXE",
+            "undercutAtr": 0.0
+          },
+          {
+            "closeLocationPct": 85.0,
+            "closeVsLowerEmaPct": 2.38,
+            "closeVsMidpointPct": 2.2,
+            "grade": "strong",
+            "penetrationPct": 0.6,
+            "stage": "ema_crossback",
+            "ticker": "NSC",
+            "undercutAtr": 0.0
+          },
+          {
+            "closeLocationPct": 87.7,
+            "closeVsLowerEmaPct": 1.57,
+            "closeVsMidpointPct": 1.48,
+            "grade": "strong",
+            "penetrationPct": 0.73,
+            "stage": "ema_crossback",
+            "ticker": "DTE",
+            "undercutAtr": 0.0
+          },
+          {
+            "closeLocationPct": 58.5,
+            "closeVsLowerEmaPct": 5.51,
+            "closeVsMidpointPct": 4.64,
+            "grade": "strong",
+            "penetrationPct": 2.32,
+            "stage": "ema_crossback",
+            "ticker": "RUN",
+            "undercutAtr": 0.0
+          },
+          {
+            "closeLocationPct": 81.9,
+            "closeVsLowerEmaPct": 1.14,
+            "closeVsMidpointPct": 1.13,
+            "grade": "strong",
+            "penetrationPct": 0.04,
+            "stage": "ema_crossback",
+            "ticker": "VNT",
+            "undercutAtr": 0.0
+          },
+          {
+            "closeLocationPct": 56.9,
+            "closeVsLowerEmaPct": 1.22,
+            "closeVsMidpointPct": 0.94,
+            "grade": "strong",
+            "penetrationPct": 0.84,
+            "stage": "ema_crossback",
+            "ticker": "NEE",
             "undercutAtr": 0.0
           },
           {
             "closeLocationPct": 92.9,
-            "closeVsLowerEmaPct": 2.06,
-            "closeVsMidpointPct": 1.73,
+            "closeVsLowerEmaPct": 2.44,
+            "closeVsMidpointPct": 2.2,
             "grade": "strong",
-            "penetrationPct": 0.99,
+            "penetrationPct": 0.65,
             "stage": "ema_crossback",
-            "ticker": "ALLY",
+            "ticker": "TXT",
             "undercutAtr": 0.0
           },
           {
-            "closeLocationPct": 66.1,
-            "closeVsLowerEmaPct": 1.29,
-            "closeVsMidpointPct": 1.03,
+            "closeLocationPct": 97.6,
+            "closeVsLowerEmaPct": 1.77,
+            "closeVsMidpointPct": 1.63,
             "grade": "strong",
-            "penetrationPct": 0.51,
+            "penetrationPct": 0.49,
             "stage": "ema_crossback",
-            "ticker": "XYL",
+            "ticker": "TRNO",
             "undercutAtr": 0.0
           },
           {
-            "closeLocationPct": 76.5,
-            "closeVsLowerEmaPct": 2.14,
-            "closeVsMidpointPct": 1.84,
+            "closeLocationPct": 80.0,
+            "closeVsLowerEmaPct": 0.61,
+            "closeVsMidpointPct": 0.58,
             "grade": "strong",
-            "penetrationPct": 1.39,
+            "penetrationPct": 0.1,
             "stage": "ema_crossback",
-            "ticker": "NPKI",
+            "ticker": "SOMN",
             "undercutAtr": 0.0
           },
           {
-            "closeLocationPct": 77.8,
-            "closeVsLowerEmaPct": 1.12,
-            "closeVsMidpointPct": 0.91,
+            "closeLocationPct": 69.6,
+            "closeVsLowerEmaPct": 1.48,
+            "closeVsMidpointPct": 1.37,
             "grade": "strong",
-            "penetrationPct": 0.41,
+            "penetrationPct": 0.14,
             "stage": "ema_crossback",
-            "ticker": "DNP",
-            "undercutAtr": 0.0
-          },
-          {
-            "closeLocationPct": 90.7,
-            "closeVsLowerEmaPct": 4.51,
-            "closeVsMidpointPct": 4.35,
-            "grade": "strong",
-            "penetrationPct": 1.2,
-            "stage": "ema_crossback",
-            "ticker": "TK",
-            "undercutAtr": 0.0
-          },
-          {
-            "closeLocationPct": 94.5,
-            "closeVsLowerEmaPct": 3.43,
-            "closeVsMidpointPct": 3.31,
-            "grade": "strong",
-            "penetrationPct": 0.79,
-            "stage": "ema_crossback",
-            "ticker": "ENVA",
-            "undercutAtr": 0.0
-          },
-          {
-            "closeLocationPct": 57.7,
-            "closeVsLowerEmaPct": 1.05,
-            "closeVsMidpointPct": 0.57,
-            "grade": "strong",
-            "penetrationPct": 0.43,
-            "stage": "ema_crossback",
-            "ticker": "BLK",
-            "undercutAtr": 0.0
-          },
-          {
-            "closeLocationPct": 92.4,
-            "closeVsLowerEmaPct": 2.87,
-            "closeVsMidpointPct": 2.5,
-            "grade": "strong",
-            "penetrationPct": 1.36,
-            "stage": "ema_crossback",
-            "ticker": "NOK",
-            "undercutAtr": 0.0
-          },
-          {
-            "closeLocationPct": 66.2,
-            "closeVsLowerEmaPct": 1.27,
-            "closeVsMidpointPct": 0.75,
-            "grade": "strong",
-            "penetrationPct": 0.34,
-            "stage": "ema_crossback",
-            "ticker": "RS",
-            "undercutAtr": 0.0
-          },
-          {
-            "closeLocationPct": 63.6,
-            "closeVsLowerEmaPct": 3.08,
-            "closeVsMidpointPct": 2.75,
-            "grade": "strong",
-            "penetrationPct": 1.28,
-            "stage": "ema_crossback",
-            "ticker": "MELI",
-            "undercutAtr": 0.0
-          },
-          {
-            "closeLocationPct": 55.9,
-            "closeVsLowerEmaPct": 1.08,
-            "closeVsMidpointPct": 0.99,
-            "grade": "strong",
-            "penetrationPct": 0.66,
-            "stage": "ema_crossback",
-            "ticker": "PEG",
-            "undercutAtr": 0.0
-          },
-          {
-            "closeLocationPct": 77.0,
-            "closeVsLowerEmaPct": 1.04,
-            "closeVsMidpointPct": 0.94,
-            "grade": "strong",
-            "penetrationPct": 0.26,
-            "stage": "ema_crossback",
-            "ticker": "STAG",
-            "undercutAtr": 0.0
-          },
-          {
-            "closeLocationPct": 61.0,
-            "closeVsLowerEmaPct": 1.42,
-            "closeVsMidpointPct": 1.31,
-            "grade": "strong",
-            "penetrationPct": 0.81,
-            "stage": "ema_crossback",
-            "ticker": "NNN",
-            "undercutAtr": 0.0
-          },
-          {
-            "closeLocationPct": 99.6,
-            "closeVsLowerEmaPct": 6.16,
-            "closeVsMidpointPct": 5.31,
-            "grade": "strong",
-            "penetrationPct": 1.06,
-            "stage": "ema_crossback",
-            "ticker": "VPG",
-            "undercutAtr": 0.0
-          },
-          {
-            "closeLocationPct": 89.8,
-            "closeVsLowerEmaPct": 3.16,
-            "closeVsMidpointPct": 3.03,
-            "grade": "strong",
-            "penetrationPct": 1.07,
-            "stage": "ema_crossback",
-            "ticker": "FSK",
-            "undercutAtr": 0.0
-          },
-          {
-            "closeLocationPct": 61.1,
-            "closeVsLowerEmaPct": 1.84,
-            "closeVsMidpointPct": 1.71,
-            "grade": "strong",
-            "penetrationPct": 1.16,
-            "stage": "ema_crossback",
-            "ticker": "BBDC",
-            "undercutAtr": 0.0
-          },
-          {
-            "closeLocationPct": 67.4,
-            "closeVsLowerEmaPct": 2.6,
-            "closeVsMidpointPct": 2.08,
-            "grade": "strong",
-            "penetrationPct": 1.28,
-            "stage": "ema_crossback",
-            "ticker": "NCDL",
-            "undercutAtr": 0.0
-          },
-          {
-            "closeLocationPct": 68.4,
-            "closeVsLowerEmaPct": 2.41,
-            "closeVsMidpointPct": 2.27,
-            "grade": "strong",
-            "penetrationPct": 1.08,
-            "stage": "ema_crossback",
-            "ticker": "CCAP",
+            "ticker": "NVRI",
             "undercutAtr": 0.0
           }
         ],
@@ -862,42 +622,7 @@
       "examples": {
         "kell_base_n_break": [],
         "kell_buyable_gap_proxy": [],
-        "kell_ema_crossback": [
-          {
-            "evidence": {
-              "closeLocationPct": 99.45945945945944,
-              "closeVsLowerEmaPct": 21.39711427938429,
-              "closeVsMidpointPct": 18.321023620661414,
-              "holdsCluster": true,
-              "penetrationPct": -14.209265679287409,
-              "touchesCluster": true,
-              "undercutAtr": 1.475317016163827
-            },
-            "grade": "borderline",
-            "reasons": [
-              "deep_ema_undercut_gt_1atr"
-            ],
-            "stage": "ema_crossback",
-            "ticker": "RFIL"
-          },
-          {
-            "evidence": {
-              "closeLocationPct": 82.33215547703118,
-              "closeVsLowerEmaPct": -0.4302851550281761,
-              "closeVsMidpointPct": -0.7787241229497366,
-              "holdsCluster": true,
-              "penetrationPct": -1.8682857888429494,
-              "touchesCluster": true,
-              "undercutAtr": 0.7092062578849643
-            },
-            "grade": "borderline",
-            "reasons": [
-              "weak_crossback_close"
-            ],
-            "stage": "ema_crossback",
-            "ticker": "SBS"
-          }
-        ],
+        "kell_ema_crossback": [],
         "kell_wedge_pop": []
       },
       "note": "Borderline is diagnostic, not a hard failure. Strong checks are deliberately stricter than the production v5 detector and are intended for calibration.",
@@ -905,370 +630,202 @@
         "kell_base_n_break": {
           "borderline": 0,
           "contradiction": 0,
-          "strong": 44,
-          "total": 44
+          "strong": 62,
+          "total": 62
         },
         "kell_buyable_gap_proxy": {
           "borderline": 0,
           "contradiction": 0,
-          "strong": 1,
-          "total": 1
+          "strong": 0,
+          "total": 0
         },
         "kell_ema_crossback": {
-          "borderline": 2,
+          "borderline": 0,
           "contradiction": 0,
-          "strong": 77,
-          "total": 79
+          "strong": 55,
+          "total": 55
         },
         "kell_wedge_pop": {
           "borderline": 0,
           "contradiction": 0,
-          "strong": 98,
-          "total": 98
+          "strong": 145,
+          "total": 145
         }
       },
       "softQualityFlags": {
         "counts": {
-          "kell_buyable_gap_proxy:weak_gap_close": 1,
-          "kell_wedge_pop:pre_pop_drift_up_gt_3pct": 1,
-          "kell_wedge_pop:weak_pop_close_location": 26
+          "kell_wedge_pop:pre_pop_drift_up_gt_3pct": 2,
+          "kell_wedge_pop:weak_pop_close_location": 13
         },
         "examples": [
           {
             "evidence": {
-              "closeLocationPct": 44.0,
-              "prePop9dPct": -1.76
+              "closeLocationPct": 35.1,
+              "prePop9dPct": -0.25
             },
             "flags": [
               "weak_pop_close_location"
             ],
             "setup": "kell_wedge_pop",
             "stage": "wedge_pop",
-            "ticker": "VRSK"
+            "ticker": "CLRO"
           },
           {
             "evidence": {
-              "closeLocationPct": 43.1,
-              "prePop9dPct": -5.46
+              "closeLocationPct": 21.0,
+              "prePop9dPct": -5.92
             },
             "flags": [
               "weak_pop_close_location"
             ],
             "setup": "kell_wedge_pop",
             "stage": "wedge_pop",
-            "ticker": "SPOT"
+            "ticker": "KNSA"
           },
           {
             "evidence": {
-              "closeLocationPct": 50.3,
-              "prePop9dPct": -3.76
+              "closeLocationPct": 46.8,
+              "prePop9dPct": -4.65
             },
             "flags": [
               "weak_pop_close_location"
             ],
             "setup": "kell_wedge_pop",
             "stage": "wedge_pop",
-            "ticker": "ADP"
+            "ticker": "G"
           },
           {
             "evidence": {
-              "closeLocationPct": 35.0,
-              "prePop9dPct": -1.04
+              "closeLocationPct": 35.3,
+              "prePop9dPct": -2.92
             },
             "flags": [
               "weak_pop_close_location"
             ],
             "setup": "kell_wedge_pop",
             "stage": "wedge_pop",
-            "ticker": "MICC"
+            "ticker": "UL"
           },
           {
             "evidence": {
-              "closeLocationPct": 22.2,
-              "prePop9dPct": -3.07
+              "closeLocationPct": 38.6,
+              "prePop9dPct": -1.81
             },
             "flags": [
               "weak_pop_close_location"
             ],
             "setup": "kell_wedge_pop",
             "stage": "wedge_pop",
-            "ticker": "VTRS"
+            "ticker": "RSG"
           },
           {
             "evidence": {
-              "closeLocationPct": 43.4,
-              "prePop9dPct": -3.05
-            },
-            "flags": [
-              "weak_pop_close_location"
-            ],
-            "setup": "kell_wedge_pop",
-            "stage": "wedge_pop",
-            "ticker": "KR"
-          },
-          {
-            "evidence": {
-              "closeLocationPct": 25.4,
-              "prePop9dPct": -2.27
-            },
-            "flags": [
-              "weak_pop_close_location"
-            ],
-            "setup": "kell_wedge_pop",
-            "stage": "wedge_pop",
-            "ticker": "PG"
-          },
-          {
-            "evidence": {
-              "closeLocationPct": 13.6,
-              "prePop9dPct": -3.27
-            },
-            "flags": [
-              "weak_pop_close_location"
-            ],
-            "setup": "kell_wedge_pop",
-            "stage": "wedge_pop",
-            "ticker": "AXTA"
-          },
-          {
-            "evidence": {
-              "closeLocationPct": 50.4,
-              "prePop9dPct": -3.99
-            },
-            "flags": [
-              "weak_pop_close_location"
-            ],
-            "setup": "kell_wedge_pop",
-            "stage": "wedge_pop",
-            "ticker": "MO"
-          },
-          {
-            "evidence": {
-              "closeLocationPct": 11.8,
-              "prePop9dPct": -3.77
-            },
-            "flags": [
-              "weak_pop_close_location"
-            ],
-            "setup": "kell_wedge_pop",
-            "stage": "wedge_pop",
-            "ticker": "MRSH"
-          },
-          {
-            "evidence": {
-              "closeLocationPct": 4.1,
-              "prePop9dPct": -1.23
-            },
-            "flags": [
-              "weak_pop_close_location"
-            ],
-            "setup": "kell_wedge_pop",
-            "stage": "wedge_pop",
-            "ticker": "ABBV"
-          },
-          {
-            "evidence": {
-              "closeLocationPct": 47.2,
-              "prePop9dPct": -6.51
-            },
-            "flags": [
-              "weak_pop_close_location"
-            ],
-            "setup": "kell_wedge_pop",
-            "stage": "wedge_pop",
-            "ticker": "WDS"
-          },
-          {
-            "evidence": {
-              "closeLocationPct": 33.6,
-              "prePop9dPct": -1.52
-            },
-            "flags": [
-              "weak_pop_close_location"
-            ],
-            "setup": "kell_wedge_pop",
-            "stage": "wedge_pop",
-            "ticker": "ESNT"
-          },
-          {
-            "evidence": {
-              "closeLocationPct": 29.7,
-              "prePop9dPct": 2.03
-            },
-            "flags": [
-              "weak_pop_close_location"
-            ],
-            "setup": "kell_wedge_pop",
-            "stage": "wedge_pop",
-            "ticker": "GLPI"
-          },
-          {
-            "evidence": {
-              "closeLocationPct": 13.2,
-              "prePop9dPct": -3.64
-            },
-            "flags": [
-              "weak_pop_close_location"
-            ],
-            "setup": "kell_wedge_pop",
-            "stage": "wedge_pop",
-            "ticker": "SLVM"
-          },
-          {
-            "evidence": {
-              "closeLocationPct": 93.5,
-              "prePop9dPct": 9.15
+              "closeLocationPct": 71.7,
+              "prePop9dPct": 3.78
             },
             "flags": [
               "pre_pop_drift_up_gt_3pct"
             ],
             "setup": "kell_wedge_pop",
             "stage": "wedge_pop",
-            "ticker": "CNR"
+            "ticker": "ABVX"
           },
           {
             "evidence": {
-              "closeLocationPct": 43.3,
-              "prePop9dPct": -4.11
+              "closeLocationPct": 49.2,
+              "prePop9dPct": 5.52
+            },
+            "flags": [
+              "pre_pop_drift_up_gt_3pct",
+              "weak_pop_close_location"
+            ],
+            "setup": "kell_wedge_pop",
+            "stage": "wedge_pop",
+            "ticker": "BRC"
+          },
+          {
+            "evidence": {
+              "closeLocationPct": 53.1,
+              "prePop9dPct": -0.85
             },
             "flags": [
               "weak_pop_close_location"
             ],
             "setup": "kell_wedge_pop",
             "stage": "wedge_pop",
-            "ticker": "EOG"
+            "ticker": "BA"
           },
           {
             "evidence": {
-              "closeLocationPct": 40.4,
-              "gapHeldPct": 89.7
-            },
-            "flags": [
-              "weak_gap_close"
-            ],
-            "setup": "kell_buyable_gap_proxy",
-            "stage": "trend_ema_support",
-            "ticker": "AMRZ"
-          },
-          {
-            "evidence": {
-              "closeLocationPct": 34.3,
-              "prePop9dPct": -3.35
+              "closeLocationPct": 53.3,
+              "prePop9dPct": -3.17
             },
             "flags": [
               "weak_pop_close_location"
             ],
             "setup": "kell_wedge_pop",
             "stage": "wedge_pop",
-            "ticker": "ALL"
+            "ticker": "GAB"
           },
           {
             "evidence": {
-              "closeLocationPct": 17.9,
-              "prePop9dPct": 2.35
+              "closeLocationPct": 38.7,
+              "prePop9dPct": -0.92
             },
             "flags": [
               "weak_pop_close_location"
             ],
             "setup": "kell_wedge_pop",
             "stage": "wedge_pop",
-            "ticker": "UVV"
+            "ticker": "PFGC"
           },
           {
             "evidence": {
-              "closeLocationPct": 50.4,
-              "prePop9dPct": -4.2
+              "closeLocationPct": 40.0,
+              "prePop9dPct": -2.01
             },
             "flags": [
               "weak_pop_close_location"
             ],
             "setup": "kell_wedge_pop",
             "stage": "wedge_pop",
-            "ticker": "XOM"
+            "ticker": "VLTO"
           },
           {
             "evidence": {
-              "closeLocationPct": 22.4,
-              "prePop9dPct": -4.42
+              "closeLocationPct": 48.3,
+              "prePop9dPct": -2.87
             },
             "flags": [
               "weak_pop_close_location"
             ],
             "setup": "kell_wedge_pop",
             "stage": "wedge_pop",
-            "ticker": "BP"
+            "ticker": "YUM"
           },
           {
             "evidence": {
-              "closeLocationPct": 10.0,
-              "prePop9dPct": -0.13
+              "closeLocationPct": 22.6,
+              "prePop9dPct": -3.4
             },
             "flags": [
               "weak_pop_close_location"
             ],
             "setup": "kell_wedge_pop",
             "stage": "wedge_pop",
-            "ticker": "HYT"
+            "ticker": "CHDN"
           },
           {
             "evidence": {
-              "closeLocationPct": 47.4,
-              "prePop9dPct": 2.6
+              "closeLocationPct": 35.1,
+              "prePop9dPct": -1.24
             },
             "flags": [
               "weak_pop_close_location"
             ],
             "setup": "kell_wedge_pop",
             "stage": "wedge_pop",
-            "ticker": "MSDL"
-          },
-          {
-            "evidence": {
-              "closeLocationPct": 45.9,
-              "prePop9dPct": -0.15
-            },
-            "flags": [
-              "weak_pop_close_location"
-            ],
-            "setup": "kell_wedge_pop",
-            "stage": "wedge_pop",
-            "ticker": "GNTX"
-          },
-          {
-            "evidence": {
-              "closeLocationPct": 42.3,
-              "prePop9dPct": -1.22
-            },
-            "flags": [
-              "weak_pop_close_location"
-            ],
-            "setup": "kell_wedge_pop",
-            "stage": "wedge_pop",
-            "ticker": "LKQ"
-          },
-          {
-            "evidence": {
-              "closeLocationPct": 49.4,
-              "prePop9dPct": -1.43
-            },
-            "flags": [
-              "weak_pop_close_location"
-            ],
-            "setup": "kell_wedge_pop",
-            "stage": "wedge_pop",
-            "ticker": "ALV"
-          },
-          {
-            "evidence": {
-              "closeLocationPct": 36.2,
-              "prePop9dPct": -1.2
-            },
-            "flags": [
-              "weak_pop_close_location"
-            ],
-            "setup": "kell_wedge_pop",
-            "stage": "wedge_pop",
-            "ticker": "ICUI"
+            "ticker": "BSAC"
           }
         ],
         "note": "These are non-canonical execution-quality observations. They do not downgrade an otherwise structurally valid Kell setup."
@@ -1283,8 +840,8 @@
   "modelVersion": "kell-overlay-v5-quality-readiness-context",
   "schemaVersion": "kell-signal-validation-v1",
   "source": {
-    "runId": "2026-12-22-eod-51221351050-1",
-    "sessionDate": "2026-12-22"
+    "runId": "2026-12-23-eod-51486590050-1",
+    "sessionDate": "2026-12-23"
   },
   "universePreserved": true
 }
