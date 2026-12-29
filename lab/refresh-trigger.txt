@@ -43,3 +43,4 @@ unified-recovery 2026-12-22T16:07:09Z session=2026-12-21 activation=2026-12-21-e
 unified-recovery 2026-12-23T15:58:37Z session=2026-12-22 activation=2026-12-22-eod-51221351050-1 manifest=063954041a0ea057ab62a973b039ca732ad9b46f8d0dc7a0e0090b568694c87e dispatch=pending
 unified-recovery 2026-12-24T15:53:31Z session=2026-12-23 activation=2026-12-23-eod-51486590050-1 manifest=131d1e38b229cdd5345e79e825fc2f54004e4149e47f5a1772ebb14a702fd76f dispatch=pending
 unified-recovery 2026-12-25T15:57:23Z session=2026-12-24 activation=2026-12-24-eod-51704548815-1 manifest=683b1cb587318e52f873262e87ccb969c0ad1bcec0aa3828d4c60ec63f93872b dispatch=pending
+unified-recovery 2026-12-29T16:44:55Z session=2026-12-28 activation=2026-12-28-eod-52445248227-1 manifest=516d8c19687aab7e2aa0f57b9f5670d5d34159178b0a2daf5a0d0b7cebe62ede dispatch=pending
